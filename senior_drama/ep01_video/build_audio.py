@@ -7,10 +7,15 @@ from tts import say
 root = Path(__file__).parent
 build = root / "build"; (build / "tts").mkdir(parents=True, exist_ok=True)
 VOICES = {k: v for k, v in json.loads((root / "voices.json").read_text()).items() if not k.startswith("_")}
-READ = {k: v for k, v in json.loads((root / "readings.json").read_text()).items() if not k.startswith("_")}
+_R = json.loads((root / "readings.json").read_text())
+READ = {k: v for k, v in _R.items() if not k.startswith("_")}
+READ_RE = _R.get("_regex", {})
 LEAD, GAP_SENT, GAP_LINE, GAP_CUE, GAP_ACT, TAIL = 0.6, 0.45, 0.8, 1.8, 2.6, 4.0
 
 def reading(t):
+    import re
+    for pat, rep in READ_RE.items():
+        t = re.sub(pat, rep, t)
     for k in sorted(READ, key=len, reverse=True):
         t = t.replace(k, READ[k])
     return t
