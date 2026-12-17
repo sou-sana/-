@@ -33,8 +33,11 @@ text((W * 3 // 4, 80), "2週間後…", 80, "white")
 label((W // 4, 420), "正雄(65)")
 label((W * 3 // 4 + 150, 420), "和子(63)")
 d.rectangle([0, H - 170, W, H], fill=(0, 0, 0))
-text((W // 2 - 170, H - 85), "家計簿の", 72, "white")
-text((W // 2 + 170, H - 85), "412万円", 96, (255, 40, 40))
-text((W // 2 + 470, H - 85), "の正体", 72, "white")
+parts = [("家計簿の", 72, "white"), ("412万円", 104, (255, 40, 40)), ("の正体", 72, "white")]
+widths = [d.textlength(t, font=f(sz)) for t, sz, _ in parts]
+x = (W - sum(widths) - 40) / 2
+for (t, sz, col), w in zip(parts, widths):
+    d.text((x, H - 85), t, font=f(sz), fill=col, anchor="lm", stroke_width=max(6, sz // 9), stroke_fill="black")
+    x += w + 20
 out = root / "outputs" / "thumbnail_ep01.jpg"; out.parent.mkdir(exist_ok=True)
 canvas.save(out, quality=92); print(out)

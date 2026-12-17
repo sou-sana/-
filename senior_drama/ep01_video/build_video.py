@@ -98,23 +98,23 @@ def ts(t):
     t = max(0, t); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
     return f"{h}:{m:02d}:{s:05.2f}"
 
-def wrap(text, n=24):
-    out, cur = [], ""
-    for ch in text:
-        cur += ch
-        if len(cur) >= n and ch in "、。」？！…":
-            out.append(cur); cur = ""
-    if cur: out.append(cur)
-    lines = []
-    for x in out:
-        lines += [x[i:i + n + 4] for i in range(0, len(x), n + 4)] if len(x) > n + 4 else [x]
-    merged = []
-    for x in lines:
-        if merged and len(merged[-1]) + len(x) <= n + 4:
-            merged[-1] += x
-        else:
-            merged.append(x)
-    return "\\N".join(merged)
+def wrap(text, n=26):
+    """長さをそろえて改行。句読点の直後を優先し、行頭に」、。が来ないようにする"""
+    import math
+    if len(text) <= n + 2:
+        return text
+    k = math.ceil(len(text) / n)
+    cuts, prev = [], 0
+    for j in range(1, k):
+        target = round(len(text) * j / k)
+        cands = [i for i in range(prev + 4, len(text) - 3) if text[i - 1] in "、。」？！…" and text[i] not in "」、。…？！"]
+        good = [i for i in cands if abs(i - target) <= 7]
+        i = min(good, key=lambda i: abs(i - target)) if good else target
+        while i < len(text) and text[i] in "」、。…？！":
+            i += 1
+        cuts.append(i); prev = i
+    parts = [text[x:y] for x, y in zip([0] + cuts, cuts + [len(text)]) if text[x:y]]
+    return "\\N".join(parts)
 
 items_note = {}
 from parse_script import parse
