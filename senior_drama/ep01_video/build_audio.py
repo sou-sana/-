@@ -20,8 +20,34 @@ def reading(t):
         t = t.replace(k, READ[k])
     return t
 
+def overrides():
+    """voicevox_fix/<役>/wav/ にユーザーがVOICEVOXで直したWAVがあれば、対応表の番号で台本の文に結びつける"""
+    import csv, re, subprocess
+    out = {}
+    for d in (root / "voicevox_fix").glob("*"):
+        table, wavdir = d / "対応表.csv", d / "wav"
+        if not table.exists() or not wavdir.exists():
+            continue
+        rows = list(csv.DictReader(open(table)))
+        files = sorted(wavdir.glob("*.wav"))
+        for f in files:
+            m = re.match(r"^0*(\d+)", f.name)
+            if not m:
+                continue
+            n = int(m.group(1))
+            if 1 <= n <= len(rows):
+                conv = build / "tts" / f"ov_{d.name}_{n:03d}.wav"
+                if not conv.exists() or conv.stat().st_mtime < f.stat().st_mtime:
+                    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(f), "-ac", "1", "-ar", "24000", "-sample_fmt", "s16", str(conv)], check=True)
+                out[(d.name, rows[n - 1]["台本の文"])] = conv
+    return out
+
+
 def main():
     items = parse()
+    ov = overrides()
+    if ov:
+        print("VOICEVOXで直した音声:", len(ov), "文")
     rate, pcm, t = 24000, [], 0.0
     def sil(sec):
         pcm.append(b"\x00\x00" * int(rate * sec))
@@ -43,7 +69,7 @@ def main():
             pending_gap = 0.0
             spoken = reading(s)
             key = hashlib.md5(json.dumps([spoken, v], ensure_ascii=False).encode()).hexdigest()[:16]
-            w = build / "tts" / f"{key}.wav"
+            w = ov.get((it["voice"], s)) or build / "tts" / f"{key}.wav"
             if not w.exists():
                 say(spoken, v, w)
             with wave.open(str(w)) as f:
