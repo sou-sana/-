@@ -31,5 +31,5 @@ for r in rows:
     best=max(vids,key=lambda x:x['views'] or 0) if vids else None
     out.append({'cid':cid,'name':meta.get('title'),'desc':meta.get('description',''),'subs':sm.group(1) if sm else '?','nvid':sm.group(2) if sm else '?','med10':med,'best':best,'latest':vids[0] if vids else None,'handle':meta.get('vanityChannelUrl','')})
     time.sleep(1)
-json.dump(out,open('voice.json','w'),ensure_ascii=False,indent=1)
+json.dump(out,open(sys.argv[2] if len(sys.argv)>2 else 'voice.json','w'),ensure_ascii=False,indent=1)
 print(len(out))
