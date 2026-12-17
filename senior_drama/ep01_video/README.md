@@ -13,7 +13,7 @@ python3 build_video.py          # 本番（1920x1080・ゆっくりズーム）�
 python3 make_thumbnail.py       # outputs/thumbnail_ep01.jpg
 python3 make_prompts.py         # images.json → 画像プロンプト_ep01.txt
 ```
-声のモデル（`genba_karute_shorts/vv/models/` に置く）：0, 1, 2, 3, 4, 7, 12, 21 の各 .vvm
+声のモデル（`genba_karute_shorts/vv/models/` に置く）：0, 1, 2, 3, 4, 7, 12, 15, 21 の各 .vvm
 （`https://github.com/VOICEVOX/voicevox_vvm/releases/download/0.16.2/<番号>.vvm`）。
 
 ## ファイル
