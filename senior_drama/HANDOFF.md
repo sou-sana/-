@@ -3,9 +3,8 @@
 新しいセッションでは、まずこのファイルを読む。最終更新：2026-12-17。
 
 ## 作業の保存場所
-- ブランチ：`claude/keen-cerf-d6hrs9`（GitHub `sou-sana/-`）。調査も台本もすべてここにコミット済み。
-- 既定ブランチ（`claude/genba-carte-short-video-pvzz84`）に統合していない場合、新しいセッションでは次を実行してから始める：
-  `git fetch origin claude/keen-cerf-d6hrs9 && git checkout claude/keen-cerf-d6hrs9`
+- 既定ブランチ `claude/genba-carte-short-video-pvzz84`（GitHub `sou-sana/-`）に統合済み（2026-12-17）。新しいセッションでは、そのまま読める。
+- 作業したブランチは `claude/keen-cerf-d6hrs9`。新しいセッションで作業したら、その成果も既定ブランチに統合する（統合はユーザーの許可を得てから）。
 
 ## 読む順番
 1. `youtube_market_research/README.md`：調査記録の一覧と「決まっていること」（ユーザーの回答・方針）
