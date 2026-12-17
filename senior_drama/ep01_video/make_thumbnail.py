@@ -34,7 +34,7 @@ text((W * 3 // 4, 155), "七回忌で…", 84, "white")
 label((W // 4, 420), "正雄(65)")
 label((W * 3 // 4 + 150, 420), "和子(63)")
 d.rectangle([0, H - 170, W, H], fill=(0, 0, 0))
-parts = [("8年間の", 72, "white"), ("412万円", 104, (255, 40, 40)), ("の正体", 72, "white")]
+parts = [("弟の借金", 72, "white"), ("412万円", 104, (255, 40, 40)), ("返したのは…", 64, "white")]
 widths = [d.textlength(t, font=f(sz)) for t, sz, _ in parts]
 x = (W - sum(widths) - 40) / 2
 for (t, sz, col), w in zip(parts, widths):
