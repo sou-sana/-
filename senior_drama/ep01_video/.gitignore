@@ -1,2 +1,3 @@
 build/
 outputs/*.mp4
+__pycache__/
