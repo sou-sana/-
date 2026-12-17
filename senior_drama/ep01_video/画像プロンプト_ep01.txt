@@ -1,0 +1,229 @@
+第1話「退職金と40年の家計簿」画像プロンプト（漫画調・16:9）
+
+【作り方】
+・げんばのカルテのときと同じサイトでOK。縦横比は16:9（横長）を選ぶ
+・プロンプトは英語のまま、1枚ずつ丸ごと貼る
+・文字・ロゴ・吹き出しが入ったら作り直す
+・同じ人物の顔をそろえるため、最初に下の「人物見本」を作り、サイトに参照画像の機能があれば、それを参照にする
+・保存名は番号どおり（01.png / 02.jpg など。png・jpg・webpどれでも可）。そろった分から、まとめてこの会話に送る
+・優先A（25枚）から作る。Bは無くても、前の画像が続けて表示されるだけで動画は完成する
+・title（タイトル画面）と02b（02の使い回し）は作らなくてよい
+
+──────────────────────────────
+人物見本（参照用。動画には使わない）
+──────────────────────────────
+[KAZUKO] Character reference sheet, full body front view and face close-up of Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+[MASAO] Character reference sheet, full body front view and face close-up of Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+[SHUJI] Character reference sheet, full body front view and face close-up of Shuji, a 60-year-old Japanese man with a receding hairline and a slightly heavy build. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+[MAYUMI] Character reference sheet, full body front view and face close-up of Mayumi, a 57-year-old Japanese woman with permed reddish-brown hair, heavy makeup and a pearl necklace. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+[MIHO] Character reference sheet, full body front view and face close-up of Miho, a 38-year-old Japanese woman with shoulder-length straight black hair, calm determined eyes. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+[NORIKO] Character reference sheet, full body front view and face close-up of Noriko, a 66-year-old Japanese woman with short silver hair, a cheerful face and a colorful scarf. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+[HATSU] Character reference sheet, full body front view and face close-up of Hatsu, an 88-year-old small frail Japanese woman with thin white hair tied back. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+[MIURA] Character reference sheet, full body front view and face close-up of Ms. Miura, a Japanese female lawyer in her 40s with short black hair, glasses and a dark suit. Plain white background. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+01（優先A）定年の夜の食卓。上機嫌でビールを掲げて笑う正雄。向かいに無表情の和子
+──────────────────────────────
+Night, a Japanese home dining table with simmered sea bream, red bean rice and beer bottles. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt laughs loudly, raising a glass of beer, arrogant and pleased. Across the table Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse sits quietly with an expressionless face, eyes lowered. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+02（優先A）夜の居間。ちゃぶ台に積まれた古い家計簿。一冊を開いたまま固まる正雄
+──────────────────────────────
+Night, a Japanese living room with tatami. Many old household account notebooks are stacked on a low round table. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt sits frozen, holding one open notebook, eyes wide in shock, trembling. A brown envelope lies beside him. Dim warm lamp light. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+03（優先A）早朝の台所。エプロン姿で家計簿をつける和子
+──────────────────────────────
+Early morning in a small Japanese kitchen. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse in an apron sits at a small desk writing carefully in a household account notebook with a pen, a cup of tea beside her, soft morning light from the window. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+04（優先B）古い家計簿が並ぶ棚（背表紙の年号は文字なしで）
+──────────────────────────────
+Close-up of a shelf with about forty old household account notebooks lined up, worn spines of different colors, faded with age, soft light. Plain spines without writing. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+05（優先B）家ではくつろいで命令口調の正雄。台所に立つ和子の背中
+──────────────────────────────
+Inside a Japanese home in the evening. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt lounges on the floor reading a newspaper, pointing and giving orders without looking up. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse stands in the kitchen in the background with her back turned, busy cooking. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+06（優先B）開いた古い家計簿。ページの端に赤ペンの丸
+──────────────────────────────
+Close-up of an open old household account notebook with neat handwritten rows, a red pen circle at the edge of the page, an old photo of a newly built Japanese house placed beside it. Handwriting is illegible, no readable text. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+07（優先B）回想：畑に立つ和子の父（年配の農家の男性）
+──────────────────────────────
+Flashback with a soft faded sepia tone. An elderly Japanese farmer man in work clothes and a straw hat stands in a field at sunset, smiling gently. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+08（優先A）平成15年。電話の前で青ざめる正雄。後ろで不安そうな和子（少し若い二人）
+──────────────────────────────
+Flashback about twenty years ago. In a Japanese home hallway, Masao in his 40s (a stocky Japanese man with short black hair and thick eyebrows) holds an old landline phone receiver, face pale with shock. Behind him his wife Kazuko in her 40s (a slim Japanese woman with a black bob) watches anxiously, hands clasped. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+09（優先A）スーパーの惣菜部で揚げ物をする40代の和子
+──────────────────────────────
+Flashback. Kazuko in her 40s (a slim Japanese woman with a black bob) works in a supermarket deli kitchen, wearing a white cap, apron and mask pulled down, frying food, sweating but determined. Early morning, fluorescent light. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+10（優先A）家計簿の同じ形の行。金額の部分を和子の指が隠している
+──────────────────────────────
+Close-up of an open household account notebook with the same row repeated every month in neat handwriting. A woman's finger covers the amount column. Illegible handwriting, no readable text. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+11（優先A）介護ベッドの横に座る和子。ベッドに小柄な老婦人ハツ
+──────────────────────────────
+A Japanese home room with a nursing care bed. Hatsu, an 88-year-old small frail Japanese woman with thin white hair tied back lies in the bed. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse sits beside the bed, gently feeding her with a spoon. Quiet afternoon light. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+12（優先A）ハツが震える手で封筒を和子に渡す
+──────────────────────────────
+Hatsu, an 88-year-old small frail Japanese woman with thin white hair tied back, lying in a nursing care bed, holds out a sealed white envelope with trembling hands. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse takes it carefully with both hands, moved. Warm soft light. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+13（優先A）夜の廊下。少し開いた襖の向こうで電話する正雄
+──────────────────────────────
+Night, a dim Japanese hallway. Through a slightly open sliding paper door, Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt is seen talking on a smartphone, grinning and gesturing confidently. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+14（優先B）廊下で立ち尽くす和子
+──────────────────────────────
+Night, a dim Japanese hallway. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse stands frozen, holding a folded towel to her chest, shocked and hurt, light leaking from a slightly open sliding door. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+15（優先B）翌朝の食卓。新聞を広げる正雄と、湯呑みを包む和子
+──────────────────────────────
+Morning at a Japanese dining table. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt hides behind a wide open newspaper, dismissive. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse sits across from him, holding a tea cup with both hands, looking at him. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+16（優先A）深夜、押し入れから出した四十冊の家計簿を読み返す和子
+──────────────────────────────
+Late night in a Japanese room. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse sits on the tatami floor surrounded by many old household account notebooks taken out of a closet, reading one under a small lamp, lonely and thoughtful. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+17（優先B）スーパーの休憩室。和子と典子が並んで座る
+──────────────────────────────
+A small supermarket staff break room. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse and Noriko, a 66-year-old Japanese woman with short silver hair, a cheerful face and a colorful scarf sit side by side in work aprons with paper cups of tea. Noriko talks with a surprised, indignant face; Kazuko listens. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+18（優先B）年金事務所の窓口。書類を受け取る和子
+──────────────────────────────
+A Japanese pension office service counter with number tickets. A friendly female clerk in her 50s explains documents across the counter. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse holds a pen, her hand slightly trembling. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+19（優先A）市役所の相談室。和子と三浦弁護士。机に家計簿3冊
+──────────────────────────────
+A small consultation room at a Japanese city hall. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse sits across a table from Ms. Miura, a Japanese female lawyer in her 40s with short black hair, glasses and a dark suit. Three old household account notebooks lie open on the table. Ms. Miura looks at them with admiration. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+20（優先B）三浦弁護士がやさしく微笑む。和子の表情がゆるむ
+──────────────────────────────
+Close-up of Ms. Miura, a Japanese female lawyer in her 40s with short black hair, glasses and a dark suit smiling kindly and reassuringly at Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse across the table. Kazuko's face softens, eyes moist. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+21（優先B）帰りのバス。家計簿を膝に抱える和子
+──────────────────────────────
+Inside a Japanese local bus in the late afternoon. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse sits by the window, holding household account notebooks on her lap with both arms, sitting up straight, a quiet strength in her face. Orange sunset light. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+22（優先B）夜、電話で娘と話す和子
+──────────────────────────────
+Night, a Japanese home. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse sits at the kitchen table holding a phone receiver to her ear, listening with tears in her eyes but smiling gently. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+23（優先B）定年の日の夜。花束を抱えて帰ってきた正雄
+──────────────────────────────
+Evening at the entrance of a Japanese home. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt in a business suit comes home holding a large bouquet of retirement flowers, proud and smug. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse greets him quietly. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+24（優先A）七回忌のあとの座敷。喪服の親族。寿司桶、遺影
+──────────────────────────────
+A Japanese tatami room after a Buddhist memorial service. Relatives in black mourning clothes sit around a low table with sushi tubs, tea and sake. A framed portrait of an old woman on a small altar. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt, Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse, Shuji, a 60-year-old Japanese man with a receding hairline and a slightly heavy build, Mayumi, a 57-year-old Japanese woman with permed reddish-brown hair, heavy makeup and a pearl necklace and Miho, a 38-year-old Japanese woman with shoulder-length straight black hair, calm determined eyes are present. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+25（優先A）和子を見下して笑う真由美
+──────────────────────────────
+Mayumi, a 57-year-old Japanese woman with permed reddish-brown hair, heavy makeup and a pearl necklace in black mourning clothes smirks condescendingly, covering her mouth with her hand, glancing sideways. Tatami room after a memorial service. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+26（優先A）座布団を持って和子の隣に座り直す美穂
+──────────────────────────────
+Miho, a 38-year-old Japanese woman with shoulder-length straight black hair, calm determined eyes in black mourning clothes stands up holding a floor cushion and sits down right next to Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse, looking straight ahead with quiet resolve. Kazuko gently places her hand on Miho's clenched fist. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+27（優先A）座卓に並ぶ三冊の家計簿と付箋
+──────────────────────────────
+Three old household account notebooks laid out side by side on a low table in a tatami room, colorful sticky notes sticking out of the pages. Relatives' hands and teacups at the edges. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+28（優先A）凍りつく座敷。驚く修二
+──────────────────────────────
+Shuji, a 60-year-old Japanese man with a receding hairline and a slightly heavy build in black mourning clothes freezes in shock, mouth open, a sake cup stopped halfway. Relatives around him stunned. Tense silent atmosphere. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+29（優先A）顔を見合わせる正雄と修二
+──────────────────────────────
+Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt and Shuji, a 60-year-old Japanese man with a receding hairline and a slightly heavy build in black mourning clothes look at each other in disbelief across a low table, both pale and speechless. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+30（優先A）家計簿から封筒を取り出す和子
+──────────────────────────────
+Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse in black mourning clothes takes a sealed old white envelope out from between the pages of a notebook, holding it carefully. Everyone watches. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+31（優先A）震える字の便箋。窓からの光
+──────────────────────────────
+Close-up of a handwritten letter on traditional Japanese stationery with shaky brush-pen handwriting, held in a woman's hands, soft light from a window. Illegible handwriting, no readable text. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+32（優先A）頭を下げる修二と真由美。黙って家計簿を見つめる正雄
+──────────────────────────────
+In a tatami room, Shuji, a 60-year-old Japanese man with a receding hairline and a slightly heavy build bows his head deeply to Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse, Mayumi, a 57-year-old Japanese woman with permed reddish-brown hair, heavy makeup and a pearl necklace bows with her hands on the tatami, and Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt stares silently at the notebooks on the table. Black mourning clothes, heavy silence. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+33（優先B）静かに語りかける和子
+──────────────────────────────
+Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse in black mourning clothes sits upright and speaks calmly to Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt, a document envelope on the table in front of her. Her expression is gentle but firm. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+34（優先A）夜、四十冊の家計簿をちゃぶ台に積む美穂
+──────────────────────────────
+Night, a Japanese living room. Miho, a 38-year-old Japanese woman with shoulder-length straight black hair, calm determined eyes stacks many old household account notebooks on a low round table in front of Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt, who sits there stunned. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+35（優先A）明け方、通帳を和子の前に置く正雄
+──────────────────────────────
+Dawn, a Japanese living room in pale blue morning light. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt, tired from reading all night, places an old bank passbook on the low table in front of Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse, looking down humbly. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+36（優先A）朝の台所。慣れない手つきで味噌汁を作る正雄と、見守る和子
+──────────────────────────────
+Morning in a Japanese kitchen. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt wears an apron awkwardly, clumsily dissolving miso into a pot with a ladle. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse watches from beside him with a small amused smile. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+37（優先B）満開の桜の駅のホーム。旅行かばんの和子と典子
+──────────────────────────────
+A Japanese train station platform with cherry blossoms in full bloom. Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse and Noriko, a 66-year-old Japanese woman with short silver hair, a cheerful face and a colorful scarf with travel bags laugh happily together. Bright spring day. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+38（優先A）夜の居間。小さなノートにたどたどしく書く正雄
+──────────────────────────────
+Night, a Japanese living room. Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt sits at a low table, hunched over a small notebook, writing slowly and clumsily with a pen, concentrating. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+39（優先A）台所の窓辺のカーネーションの鉢
+──────────────────────────────
+A small pot of red carnations on a Japanese kitchen windowsill, soft evening light, a household account notebook and a pen beside it. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles
+
+──────────────────────────────
+40（優先B）家計簿と湯呑み。やわらかい光
+──────────────────────────────
+A still life of an old household account notebook, a pen and a Japanese tea cup on a wooden table, soft warm light, peaceful mood. Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles

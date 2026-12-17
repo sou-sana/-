@@ -1,0 +1,395 @@
+{
+  "_note": "画像の割り当て。start は台本の（映像）の番号（cue）か、その文から切り替える文字列（at）。use があれば別の画像を使い回す。優先A＝冒頭と山場、B＝無ければ前の画像を続けて使う",
+  "style": "Japanese anime-style illustration in the style of a heartwarming manga drama, clean line art, soft cel shading, warm muted colors, gentle natural lighting, expressive but restrained faces, 16:9 horizontal composition, no text, no letters, no numbers, no logos, no speech bubbles",
+  "characters": {
+    "KAZUKO": "Kazuko, a 63-year-old Japanese woman with short gray-streaked black hair in a neat bob, gentle tired eyes, slim, wearing a beige cardigan over a light blue blouse",
+    "MASAO": "Masao, a 65-year-old Japanese man with short gray hair, thick eyebrows, stocky build, wearing a brown cardigan over a white shirt",
+    "SHUJI": "Shuji, a 60-year-old Japanese man with a receding hairline and a slightly heavy build",
+    "MAYUMI": "Mayumi, a 57-year-old Japanese woman with permed reddish-brown hair, heavy makeup and a pearl necklace",
+    "MIHO": "Miho, a 38-year-old Japanese woman with shoulder-length straight black hair, calm determined eyes",
+    "NORIKO": "Noriko, a 66-year-old Japanese woman with short silver hair, a cheerful face and a colorful scarf",
+    "HATSU": "Hatsu, an 88-year-old small frail Japanese woman with thin white hair tied back",
+    "MIURA": "Ms. Miura, a Japanese female lawyer in her 40s with short black hair, glasses and a dark suit"
+  },
+  "images": [
+    {
+      "id": "01",
+      "start": {
+        "cue": 1
+      },
+      "pri": "A",
+      "jp": "定年の夜の食卓。上機嫌でビールを掲げて笑う正雄。向かいに無表情の和子",
+      "en": "Night, a Japanese home dining table with simmered sea bream, red bean rice and beer bottles. MASAO laughs loudly, raising a glass of beer, arrogant and pleased. Across the table KAZUKO sits quietly with an expressionless face, eyes lowered."
+    },
+    {
+      "id": "02",
+      "start": {
+        "cue": 2
+      },
+      "pri": "A",
+      "jp": "夜の居間。ちゃぶ台に積まれた古い家計簿。一冊を開いたまま固まる正雄",
+      "en": "Night, a Japanese living room with tatami. Many old household account notebooks are stacked on a low round table. MASAO sits frozen, holding one open notebook, eyes wide in shock, trembling. A brown envelope lies beside him. Dim warm lamp light."
+    },
+    {
+      "id": "title",
+      "start": {
+        "cue": 3
+      },
+      "pri": "-",
+      "jp": "タイトル（自動で作る）",
+      "en": ""
+    },
+    {
+      "id": "03",
+      "start": {
+        "cue": 4
+      },
+      "pri": "A",
+      "jp": "早朝の台所。エプロン姿で家計簿をつける和子",
+      "en": "Early morning in a small Japanese kitchen. KAZUKO in an apron sits at a small desk writing carefully in a household account notebook with a pen, a cup of tea beside her, soft morning light from the window."
+    },
+    {
+      "id": "04",
+      "start": {
+        "cue": 5
+      },
+      "pri": "B",
+      "jp": "古い家計簿が並ぶ棚（背表紙の年号は文字なしで）",
+      "en": "Close-up of a shelf with about forty old household account notebooks lined up, worn spines of different colors, faded with age, soft light. Plain spines without writing."
+    },
+    {
+      "id": "05",
+      "start": {
+        "at": "夫は、昔から外では評判のいい人でした"
+      },
+      "pri": "B",
+      "jp": "家ではくつろいで命令口調の正雄。台所に立つ和子の背中",
+      "en": "Inside a Japanese home in the evening. MASAO lounges on the floor reading a newspaper, pointing and giving orders without looking up. KAZUKO stands in the kitchen in the background with her back turned, busy cooking."
+    },
+    {
+      "id": "06",
+      "start": {
+        "cue": 6
+      },
+      "pri": "B",
+      "jp": "開いた古い家計簿。ページの端に赤ペンの丸",
+      "en": "Close-up of an open old household account notebook with neat handwritten rows, a red pen circle at the edge of the page, an old photo of a newly built Japanese house placed beside it. Handwriting is illegible, no readable text."
+    },
+    {
+      "id": "07",
+      "start": {
+        "at": "父が畑を手放して"
+      },
+      "pri": "B",
+      "jp": "回想：畑に立つ和子の父（年配の農家の男性）",
+      "en": "Flashback with a soft faded sepia tone. An elderly Japanese farmer man in work clothes and a straw hat stands in a field at sunset, smiling gently."
+    },
+    {
+      "id": "08",
+      "start": {
+        "cue": 7
+      },
+      "pri": "A",
+      "jp": "平成15年。電話の前で青ざめる正雄。後ろで不安そうな和子（少し若い二人）",
+      "en": "Flashback about twenty years ago. In a Japanese home hallway, Masao in his 40s (a stocky Japanese man with short black hair and thick eyebrows) holds an old landline phone receiver, face pale with shock. Behind him his wife Kazuko in her 40s (a slim Japanese woman with a black bob) watches anxiously, hands clasped."
+    },
+    {
+      "id": "09",
+      "start": {
+        "at": "私はその月から、近くのスーパーの惣菜部で"
+      },
+      "pri": "A",
+      "jp": "スーパーの惣菜部で揚げ物をする40代の和子",
+      "en": "Flashback. Kazuko in her 40s (a slim Japanese woman with a black bob) works in a supermarket deli kitchen, wearing a white cap, apron and mask pulled down, frying food, sweating but determined. Early morning, fluorescent light."
+    },
+    {
+      "id": "10",
+      "start": {
+        "cue": 8
+      },
+      "pri": "A",
+      "jp": "家計簿の同じ形の行。金額の部分を和子の指が隠している",
+      "en": "Close-up of an open household account notebook with the same row repeated every month in neat handwriting. A woman's finger covers the amount column. Illegible handwriting, no readable text."
+    },
+    {
+      "id": "11",
+      "start": {
+        "cue": 9
+      },
+      "pri": "A",
+      "jp": "介護ベッドの横に座る和子。ベッドに小柄な老婦人ハツ",
+      "en": "A Japanese home room with a nursing care bed. HATSU lies in the bed. KAZUKO sits beside the bed, gently feeding her with a spoon. Quiet afternoon light."
+    },
+    {
+      "id": "12",
+      "start": {
+        "at": "亡くなる半年前、お義母さんは"
+      },
+      "pri": "A",
+      "jp": "ハツが震える手で封筒を和子に渡す",
+      "en": "HATSU, lying in a nursing care bed, holds out a sealed white envelope with trembling hands. KAZUKO takes it carefully with both hands, moved. Warm soft light."
+    },
+    {
+      "id": "13",
+      "start": {
+        "cue": 10
+      },
+      "pri": "A",
+      "jp": "夜の廊下。少し開いた襖の向こうで電話する正雄",
+      "en": "Night, a dim Japanese hallway. Through a slightly open sliding paper door, MASAO is seen talking on a smartphone, grinning and gesturing confidently."
+    },
+    {
+      "id": "14",
+      "start": {
+        "at": "私は、廊下に立ったまま"
+      },
+      "pri": "B",
+      "jp": "廊下で立ち尽くす和子",
+      "en": "Night, a dim Japanese hallway. KAZUKO stands frozen, holding a folded towel to her chest, shocked and hurt, light leaking from a slightly open sliding door."
+    },
+    {
+      "id": "15",
+      "start": {
+        "cue": 11
+      },
+      "pri": "B",
+      "jp": "翌朝の食卓。新聞を広げる正雄と、湯呑みを包む和子",
+      "en": "Morning at a Japanese dining table. MASAO hides behind a wide open newspaper, dismissive. KAZUKO sits across from him, holding a tea cup with both hands, looking at him."
+    },
+    {
+      "id": "16",
+      "start": {
+        "at": "その夜、私は押し入れの奥から"
+      },
+      "pri": "A",
+      "jp": "深夜、押し入れから出した四十冊の家計簿を読み返す和子",
+      "en": "Late night in a Japanese room. KAZUKO sits on the tatami floor surrounded by many old household account notebooks taken out of a closet, reading one under a small lamp, lonely and thoughtful."
+    },
+    {
+      "id": "17",
+      "start": {
+        "cue": 12
+      },
+      "pri": "B",
+      "jp": "スーパーの休憩室。和子と典子が並んで座る",
+      "en": "A small supermarket staff break room. KAZUKO and NORIKO sit side by side in work aprons with paper cups of tea. NORIKO talks with a surprised, indignant face; KAZUKO listens."
+    },
+    {
+      "id": "18",
+      "start": {
+        "cue": 13
+      },
+      "pri": "B",
+      "jp": "年金事務所の窓口。書類を受け取る和子",
+      "en": "A Japanese pension office service counter with number tickets. A friendly female clerk in her 50s explains documents across the counter. KAZUKO holds a pen, her hand slightly trembling."
+    },
+    {
+      "id": "19",
+      "start": {
+        "cue": 14
+      },
+      "pri": "A",
+      "jp": "市役所の相談室。和子と三浦弁護士。机に家計簿3冊",
+      "en": "A small consultation room at a Japanese city hall. KAZUKO sits across a table from MIURA. Three old household account notebooks lie open on the table. MIURA looks at them with admiration."
+    },
+    {
+      "id": "20",
+      "start": {
+        "at": "私、離婚したいわけじゃないんです"
+      },
+      "pri": "B",
+      "jp": "三浦弁護士がやさしく微笑む。和子の表情がゆるむ",
+      "en": "Close-up of MIURA smiling kindly and reassuringly at KAZUKO across the table. KAZUKO's face softens, eyes moist."
+    },
+    {
+      "id": "21",
+      "start": {
+        "at": "帰りのバスの中で"
+      },
+      "pri": "B",
+      "jp": "帰りのバス。家計簿を膝に抱える和子",
+      "en": "Inside a Japanese local bus in the late afternoon. KAZUKO sits by the window, holding household account notebooks on her lap with both arms, sitting up straight, a quiet strength in her face. Orange sunset light."
+    },
+    {
+      "id": "22",
+      "start": {
+        "cue": 15
+      },
+      "pri": "B",
+      "jp": "夜、電話で娘と話す和子",
+      "en": "Night, a Japanese home. KAZUKO sits at the kitchen table holding a phone receiver to her ear, listening with tears in her eyes but smiling gently."
+    },
+    {
+      "id": "23",
+      "start": {
+        "cue": 16
+      },
+      "pri": "B",
+      "jp": "定年の日の夜。花束を抱えて帰ってきた正雄",
+      "en": "Evening at the entrance of a Japanese home. MASAO in a business suit comes home holding a large bouquet of retirement flowers, proud and smug. KAZUKO greets him quietly."
+    },
+    {
+      "id": "24",
+      "start": {
+        "cue": 17
+      },
+      "pri": "A",
+      "jp": "七回忌のあとの座敷。喪服の親族。寿司桶、遺影",
+      "en": "A Japanese tatami room after a Buddhist memorial service. Relatives in black mourning clothes sit around a low table with sushi tubs, tea and sake. A framed portrait of an old woman on a small altar. MASAO, KAZUKO, SHUJI, MAYUMI and MIHO are present."
+    },
+    {
+      "id": "25",
+      "start": {
+        "at": "お義姉さんは、外で働いたことがないから"
+      },
+      "pri": "A",
+      "jp": "和子を見下して笑う真由美",
+      "en": "MAYUMI in black mourning clothes smirks condescendingly, covering her mouth with her hand, glancing sideways. Tatami room after a memorial service."
+    },
+    {
+      "id": "26",
+      "start": {
+        "at": "美穂が、黙って座布団を持って"
+      },
+      "pri": "A",
+      "jp": "座布団を持って和子の隣に座り直す美穂",
+      "en": "MIHO in black mourning clothes stands up holding a floor cushion and sits down right next to KAZUKO, looking straight ahead with quiet resolve. KAZUKO gently places her hand on MIHO's clenched fist."
+    },
+    {
+      "id": "27",
+      "start": {
+        "cue": 18
+      },
+      "pri": "A",
+      "jp": "座卓に並ぶ三冊の家計簿と付箋",
+      "en": "Three old household account notebooks laid out side by side on a low table in a tatami room, colorful sticky notes sticking out of the pages. Relatives' hands and teacups at the edges."
+    },
+    {
+      "id": "28",
+      "start": {
+        "at": "修二さんから届いたのは、最初の三か月だけでした"
+      },
+      "pri": "A",
+      "jp": "凍りつく座敷。驚く修二",
+      "en": "SHUJI in black mourning clothes freezes in shock, mouth open, a sake cup stopped halfway. Relatives around him stunned. Tense silent atmosphere."
+    },
+    {
+      "id": "29",
+      "start": {
+        "at": "兄は弟が返していると思い"
+      },
+      "pri": "A",
+      "jp": "顔を見合わせる正雄と修二",
+      "en": "MASAO and SHUJI in black mourning clothes look at each other in disbelief across a low table, both pale and speechless."
+    },
+    {
+      "id": "30",
+      "start": {
+        "at": "三冊目のページの間に、あの封筒を"
+      },
+      "pri": "A",
+      "jp": "家計簿から封筒を取り出す和子",
+      "en": "KAZUKO in black mourning clothes takes a sealed old white envelope out from between the pages of a notebook, holding it carefully. Everyone watches."
+    },
+    {
+      "id": "31",
+      "start": {
+        "cue": 19
+      },
+      "pri": "A",
+      "jp": "震える字の便箋。窓からの光",
+      "en": "Close-up of a handwritten letter on traditional Japanese stationery with shaky brush-pen handwriting, held in a woman's hands, soft light from a window. Illegible handwriting, no readable text."
+    },
+    {
+      "id": "32",
+      "start": {
+        "at": "読み終えたとき、座敷の誰も"
+      },
+      "pri": "A",
+      "jp": "頭を下げる修二と真由美。黙って家計簿を見つめる正雄",
+      "en": "In a tatami room, SHUJI bows his head deeply to KAZUKO, MAYUMI bows with her hands on the tatami, and MASAO stares silently at the notebooks on the table. Black mourning clothes, heavy silence."
+    },
+    {
+      "id": "33",
+      "start": {
+        "at": "私は、もう一枚、封筒を座卓に置きました"
+      },
+      "pri": "B",
+      "jp": "静かに語りかける和子",
+      "en": "KAZUKO in black mourning clothes sits upright and speaks calmly to MASAO, a document envelope on the table in front of her. Her expression is gentle but firm."
+    },
+    {
+      "id": "34",
+      "start": {
+        "at": "修二さんたちが帰ったあと、美穂は"
+      },
+      "pri": "A",
+      "jp": "夜、四十冊の家計簿をちゃぶ台に積む美穂",
+      "en": "Night, a Japanese living room. MIHO stacks many old household account notebooks on a low round table in front of MASAO, who sits there stunned."
+    },
+    {
+      "id": "02b",
+      "start": {
+        "cue": 20
+      },
+      "use": "02",
+      "pri": "-",
+      "jp": "（02を使い回す：冒頭の予告と同じ構図）",
+      "en": ""
+    },
+    {
+      "id": "35",
+      "start": {
+        "cue": 21
+      },
+      "pri": "A",
+      "jp": "明け方、通帳を和子の前に置く正雄",
+      "en": "Dawn, a Japanese living room in pale blue morning light. MASAO, tired from reading all night, places an old bank passbook on the low table in front of KAZUKO, looking down humbly."
+    },
+    {
+      "id": "36",
+      "start": {
+        "cue": 22
+      },
+      "pri": "A",
+      "jp": "朝の台所。慣れない手つきで味噌汁を作る正雄と、見守る和子",
+      "en": "Morning in a Japanese kitchen. MASAO wears an apron awkwardly, clumsily dissolving miso into a pot with a ladle. KAZUKO watches from beside him with a small amused smile."
+    },
+    {
+      "id": "37",
+      "start": {
+        "cue": 23
+      },
+      "pri": "B",
+      "jp": "満開の桜の駅のホーム。旅行かばんの和子と典子",
+      "en": "A Japanese train station platform with cherry blossoms in full bloom. KAZUKO and NORIKO with travel bags laugh happily together. Bright spring day."
+    },
+    {
+      "id": "38",
+      "start": {
+        "cue": 24
+      },
+      "pri": "A",
+      "jp": "夜の居間。小さなノートにたどたどしく書く正雄",
+      "en": "Night, a Japanese living room. MASAO sits at a low table, hunched over a small notebook, writing slowly and clumsily with a pen, concentrating."
+    },
+    {
+      "id": "39",
+      "start": {
+        "at": "台所の窓辺に、小さなカーネーションの鉢"
+      },
+      "pri": "A",
+      "jp": "台所の窓辺のカーネーションの鉢",
+      "en": "A small pot of red carnations on a Japanese kitchen windowsill, soft evening light, a household account notebook and a pen beside it."
+    },
+    {
+      "id": "40",
+      "start": {
+        "cue": 25
+      },
+      "pri": "B",
+      "jp": "家計簿と湯呑み。やわらかい光",
+      "en": "A still life of an old household account notebook, a pen and a Japanese tea cup on a wooden table, soft warm light, peaceful mood."
+    }
+  ]
+}
