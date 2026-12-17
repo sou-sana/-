@@ -31,7 +31,9 @@ sents, total = tl["sentences"], tl["total"]
 # 1) 画像の切り替え時刻
 def start_of(im):
     s = im["start"]
-    if "cue" in s:
+    if "cue_text" in s:
+        t = next(c["start"] for c in tl["cues"] if c["text"].startswith(s["cue_text"]))
+    elif "cue" in s:
         t = tl["cues"][s["cue"] - 1]["start"]
     else:
         t = next(x["start"] for x in sents if s["at"] in x["text"])

@@ -27,13 +27,13 @@ def label(xy, s):
     box = d.textbbox((x, y), s, font=f(34), anchor="mm")
     d.rounded_rectangle([box[0] - 14, box[1] - 8, box[2] + 14, box[3] + 8], radius=10, fill=(255, 255, 255))
     d.text((x, y), s, font=f(34), fill="black", anchor="mm")
-text((W // 4, 70), "退職金1000万は", 64, (255, 230, 0))
-text((W // 4, 150), "俺の金だ", 84, (255, 230, 0))
+text((W // 4, 70), "専業主婦は", 72, (255, 230, 0))
+text((W // 4, 160), "タダ飯だ", 92, (255, 230, 0))
 text((W * 3 // 4, 80), "2週間後…", 80, "white")
 label((W // 4, 420), "正雄(65)")
 label((W * 3 // 4 + 150, 420), "和子(63)")
 d.rectangle([0, H - 170, W, H], fill=(0, 0, 0))
-parts = [("家計簿の", 72, "white"), ("412万円", 104, (255, 40, 40)), ("の正体", 72, "white")]
+parts = [("家事40年分", 72, "white"), ("7772万円", 104, (255, 40, 40))]
 widths = [d.textlength(t, font=f(sz)) for t, sz, _ in parts]
 x = (W - sum(widths) - 40) / 2
 for (t, sz, col), w in zip(parts, widths):

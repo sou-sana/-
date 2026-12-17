@@ -13,9 +13,18 @@
   },
   "images": [
     {
+      "id": "00",
+      "start": {
+        "cue_text": "夜。ちゃぶ台の上の一枚の紙"
+      },
+      "pri": "A",
+      "jp": "夜、男の震える手が一枚の手書きの明細書を持っている（顔は映さない）",
+      "en": "Night, close-up of an old man's trembling hands holding a single handwritten sheet of paper over a low table, old household account notebooks blurred in the background, dim lamp light. Face not shown. The handwriting is illegible, no readable text."
+    },
+    {
       "id": "01",
       "start": {
-        "cue": 1
+        "cue_text": "夜の食卓。鯛の煮付け、赤飯、"
       },
       "pri": "A",
       "jp": "定年の夜の食卓。上機嫌でビールを掲げて笑う正雄。向かいに無表情の和子",
@@ -24,16 +33,16 @@
     {
       "id": "02",
       "start": {
-        "cue": 2
+        "cue_text": "二週間後の夜。居間。"
       },
       "pri": "A",
-      "jp": "夜の居間。ちゃぶ台に積まれた古い家計簿。一冊を開いたまま固まる正雄",
-      "en": "Night, a Japanese living room with tatami. Many old household account notebooks are stacked on a low round table. MASAO sits frozen, holding one open notebook, eyes wide in shock, trembling. A brown envelope lies beside him. Dim warm lamp light."
+      "jp": "夜の居間。積まれた家計簿の前で、一枚の明細書を持って固まる正雄",
+      "en": "Night, a Japanese living room with tatami. Many old household account notebooks are stacked on a low round table. MASAO sits frozen, holding a single handwritten sheet of paper, eyes wide in shock, trembling. Dim warm lamp light."
     },
     {
       "id": "title",
       "start": {
-        "cue": 3
+        "cue_text": "タイトル"
       },
       "pri": "-",
       "jp": "タイトル（自動で作る）",
@@ -42,7 +51,7 @@
     {
       "id": "03",
       "start": {
-        "cue": 4
+        "cue_text": "早朝の台所。エプロン姿の和子"
       },
       "pri": "A",
       "jp": "早朝の台所。エプロン姿で家計簿をつける和子",
@@ -51,7 +60,7 @@
     {
       "id": "04",
       "start": {
-        "cue": 5
+        "cue_text": "古い家計簿の背表紙。「昭和六"
       },
       "pri": "B",
       "jp": "古い家計簿が並ぶ棚（背表紙の年号は文字なしで）",
@@ -69,7 +78,7 @@
     {
       "id": "06",
       "start": {
-        "cue": 6
+        "cue_text": "平成七年の家計簿。ページの端"
       },
       "pri": "B",
       "jp": "開いた古い家計簿。ページの端に赤ペンの丸",
@@ -87,7 +96,7 @@
     {
       "id": "08",
       "start": {
-        "cue": 7
+        "cue_text": "平成十五年。電話の前で青ざめ"
       },
       "pri": "A",
       "jp": "平成15年。電話の前で青ざめる正雄。後ろで不安そうな和子（少し若い二人）",
@@ -105,7 +114,7 @@
     {
       "id": "10",
       "start": {
-        "cue": 8
+        "cue_text": "家計簿の一ページに、毎月同じ"
       },
       "pri": "A",
       "jp": "家計簿の同じ形の行。金額の部分を和子の指が隠している",
@@ -114,7 +123,7 @@
     {
       "id": "11",
       "start": {
-        "cue": 9
+        "cue_text": "介護ベッドの横に座る和子。ベ"
       },
       "pri": "A",
       "jp": "介護ベッドの横に座る和子。ベッドに小柄な老婦人ハツ",
@@ -132,7 +141,7 @@
     {
       "id": "13",
       "start": {
-        "cue": 10
+        "cue_text": "夜の廊下。少しだけ開いた襖の"
       },
       "pri": "A",
       "jp": "夜の廊下。少し開いた襖の向こうで電話する正雄",
@@ -150,7 +159,7 @@
     {
       "id": "15",
       "start": {
-        "cue": 11
+        "cue_text": "翌朝の食卓。新聞を広げる正雄"
       },
       "pri": "B",
       "jp": "翌朝の食卓。新聞を広げる正雄と、湯呑みを包む和子",
@@ -168,7 +177,7 @@
     {
       "id": "17",
       "start": {
-        "cue": 12
+        "cue_text": "スーパーの休憩室。紙コップの"
       },
       "pri": "B",
       "jp": "スーパーの休憩室。和子と典子が並んで座る",
@@ -177,7 +186,7 @@
     {
       "id": "18",
       "start": {
-        "cue": 13
+        "cue_text": "年金事務所の窓口。番号札。カ"
       },
       "pri": "B",
       "jp": "年金事務所の窓口。書類を受け取る和子",
@@ -186,7 +195,7 @@
     {
       "id": "19",
       "start": {
-        "cue": 14
+        "cue_text": "市役所の小さな相談室。机をは"
       },
       "pri": "A",
       "jp": "市役所の相談室。和子と三浦弁護士。机に家計簿3冊",
@@ -213,16 +222,25 @@
     {
       "id": "22",
       "start": {
-        "cue": 15
+        "cue_text": "夜。和子の家の電話。受話器を"
       },
       "pri": "B",
       "jp": "夜、電話で娘と話す和子",
       "en": "Night, a Japanese home. KAZUKO sits at the kitchen table holding a phone receiver to her ear, listening with tears in her eyes but smiling gently."
     },
     {
+      "id": "22b",
+      "start": {
+        "cue_text": "深夜の台所。家計簿の山の横で"
+      },
+      "pri": "A",
+      "jp": "深夜の台所。家計簿の山の横で、一枚の紙に書き出す和子",
+      "en": "Late night in a Japanese kitchen. KAZUKO sits at the table beside a pile of old household account notebooks, writing carefully on a single sheet of paper with a pen, focused and calm, a small lamp lighting her face. The handwriting is illegible, no readable text."
+    },
+    {
       "id": "23",
       "start": {
-        "cue": 16
+        "cue_text": "定年の夜の食卓。冒頭と同じ場"
       },
       "pri": "B",
       "jp": "定年の日の夜。花束を抱えて帰ってきた正雄",
@@ -231,7 +249,7 @@
     {
       "id": "24",
       "start": {
-        "cue": 17
+        "cue_text": "お寺の本堂での法要。そのあと"
       },
       "pri": "A",
       "jp": "七回忌のあとの座敷。喪服の親族。寿司桶、遺影",
@@ -258,11 +276,11 @@
     {
       "id": "27",
       "start": {
-        "cue": 18
+        "cue_text": "座卓の上に、三冊の家計簿と"
       },
       "pri": "A",
-      "jp": "座卓に並ぶ三冊の家計簿と付箋",
-      "en": "Three old household account notebooks laid out side by side on a low table in a tatami room, colorful sticky notes sticking out of the pages. Relatives' hands and teacups at the edges."
+      "jp": "座卓に三冊の家計簿と一枚の手書きの明細書",
+      "en": "On a low table in a tatami room, three old household account notebooks with colorful sticky notes, and a single handwritten sheet of paper placed in front of them. Relatives' hands and teacups at the edges. The handwriting is illegible, no readable text."
     },
     {
       "id": "28",
@@ -294,7 +312,7 @@
     {
       "id": "31",
       "start": {
-        "cue": 19
+        "cue_text": "震える字で書かれた便箋。窓か"
       },
       "pri": "A",
       "jp": "震える字の便箋。窓からの光",
@@ -310,13 +328,22 @@
       "en": "In a tatami room, SHUJI bows his head deeply to KAZUKO, MAYUMI bows with her hands on the tatami, and MASAO stares silently at the notebooks on the table. Black mourning clothes, heavy silence."
     },
     {
+      "id": "32b",
+      "start": {
+        "at": "夫は、明細書の一番下の行に"
+      },
+      "pri": "A",
+      "jp": "明細書の最後の一行を見て青ざめる正雄",
+      "en": "Close-up of MASAO in black mourning clothes staring at a single handwritten sheet of paper in his hands, face turning pale, sweat on his forehead, in a tatami room. The handwriting is illegible, no readable text."
+    },
+    {
       "id": "33",
       "start": {
-        "at": "私は、もう一枚、封筒を座卓に置きました"
+        "at": "請求するつもりは、ありません"
       },
       "pri": "B",
       "jp": "静かに語りかける和子",
-      "en": "KAZUKO in black mourning clothes sits upright and speaks calmly to MASAO, a document envelope on the table in front of her. Her expression is gentle but firm."
+      "en": "KAZUKO in black mourning clothes sits upright and speaks calmly to MASAO across a low table. Her expression is gentle but firm, eyes moist."
     },
     {
       "id": "34",
@@ -330,7 +357,7 @@
     {
       "id": "02b",
       "start": {
-        "cue": 20
+        "cue_text": "冒頭の予告と同じ構図。居間の"
       },
       "use": "02",
       "pri": "-",
@@ -340,7 +367,7 @@
     {
       "id": "35",
       "start": {
-        "cue": 21
+        "cue_text": "明け方の居間。正雄が、古い銀"
       },
       "pri": "A",
       "jp": "明け方、通帳を和子の前に置く正雄",
@@ -349,7 +376,7 @@
     {
       "id": "36",
       "start": {
-        "cue": 22
+        "cue_text": "朝の台所。慣れない手つきで味"
       },
       "pri": "A",
       "jp": "朝の台所。慣れない手つきで味噌汁を作る正雄と、見守る和子",
@@ -358,7 +385,7 @@
     {
       "id": "37",
       "start": {
-        "cue": 23
+        "cue_text": "駅のホーム。旅行かばんを持っ"
       },
       "pri": "B",
       "jp": "満開の桜の駅のホーム。旅行かばんの和子と典子",
@@ -367,7 +394,7 @@
     {
       "id": "38",
       "start": {
-        "cue": 24
+        "cue_text": "夜の居間。正雄が小さなノート"
       },
       "pri": "A",
       "jp": "夜の居間。小さなノートにたどたどしく書く正雄",
@@ -385,7 +412,7 @@
     {
       "id": "40",
       "start": {
-        "cue": 25
+        "cue_text": "家計簿と湯呑み。やわらかい光"
       },
       "pri": "B",
       "jp": "家計簿と湯呑み。やわらかい光",
