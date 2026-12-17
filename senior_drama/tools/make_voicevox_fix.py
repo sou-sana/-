@@ -8,7 +8,7 @@ from pathlib import Path
 from parse_script import parse
 from build_audio import reading
 role = sys.argv[1]
-root = Path(__file__).parent
+from ep import EP as root
 d = root / "voicevox_fix" / role
 d.mkdir(parents=True, exist_ok=True)
 seen = []

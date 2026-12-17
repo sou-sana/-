@@ -1,0 +1,79 @@
+{
+ "id": "ep01",
+ "label": "第1話",
+ "script": "../scripts/ep01_taishokukin_kakeibo.md",
+ "title_card": "退職金と40年の家計簿",
+ "output_name": "ep01_退職金と40年の家計簿",
+ "names": {
+  "和子": "カズコ",
+  "正雄": "マサオ",
+  "修二": "シュウジ",
+  "真由美": "マユミ",
+  "美穂": "ミホ",
+  "典子": "ノリコ",
+  "ハツ": "ハツ",
+  "三浦": "ミウラ"
+ },
+ "thumbnail": {
+  "left_image": "01",
+  "right_image": "02",
+  "left_lines": [
+   [
+    "タダ飯",
+    84,
+    "#FFE600"
+   ],
+   [
+    "食らいが",
+    92,
+    "#FFE600"
+   ]
+  ],
+  "right_lines": [
+   [
+    "義母の",
+    64,
+    "#FFFFFF"
+   ],
+   [
+    "七回忌で…",
+    84,
+    "#FFFFFF"
+   ]
+  ],
+  "labels": [
+   [
+    "正雄(65)",
+    0.25,
+    420
+   ],
+   [
+    "和子(63)",
+    0.87,
+    420
+   ]
+  ],
+  "bottom": [
+   [
+    "弟の借金",
+    72,
+    "#FFFFFF"
+   ],
+   [
+    "412万円",
+    104,
+    "#FF2828"
+   ],
+   [
+    "返したのは…",
+    64,
+    "#FFFFFF"
+   ]
+  ]
+ },
+ "title_checks": [
+  "../../youtube_market_research/title_competition_ep01_2026-12-17.md",
+  "../../youtube_market_research/title_competition_ep01_02_2026-12-17.md",
+  "../../youtube_market_research/title_competition_ep01_03_2026-12-17.md"
+ ]
+}

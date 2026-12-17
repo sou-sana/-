@@ -4,12 +4,10 @@ from pathlib import Path
 from parse_script import parse
 from tts import say
 
-root = Path(__file__).parent
-build = root / "build"; (build / "tts").mkdir(parents=True, exist_ok=True)
-VOICES = {k: v for k, v in json.loads((root / "voices.json").read_text()).items() if not k.startswith("_")}
-_R = json.loads((root / "readings.json").read_text())
-READ = {k: v for k, v in _R.items() if not k.startswith("_")}
-READ_RE = _R.get("_regex", {})
+from ep import EP as root, BUILD as build, voices, readings
+(build / "tts").mkdir(parents=True, exist_ok=True)
+VOICES = voices()
+READ, READ_RE = readings()
 LEAD, GAP_SENT, GAP_LINE, GAP_CUE, GAP_ACT, TAIL = 0.6, 0.45, 0.8, 1.8, 2.6, 4.0
 
 def reading(t):
@@ -43,6 +41,29 @@ def overrides():
     return out
 
 
+def wav_for(voice, s, ov):
+    """その文に使うWAV（直したWAVがあればそれ、なければ合成のキャッシュ）"""
+    v = VOICES[voice]
+    spoken = reading(s)
+    key = hashlib.md5(json.dumps([spoken, {k: v[k] for k in ("name", "style_id", "speed", "pitch", "intonation", "volume") if k in v}], ensure_ascii=False).encode()).hexdigest()[:16]
+    return spoken, ov.get((voice, s)) or build / "tts" / f"{key}.wav"
+
+
+def source_hash(items=None, ov=None):
+    """台本・声・読み・差し替え音声の中身の指紋。timeline.json に残し、check_episode.py が「音声が古くないか」を見る"""
+    items = items if items is not None else parse()
+    ov = ov if ov is not None else overrides()
+    ids = []
+    for it in items:
+        if it["type"] == "cue":
+            ids.append("cue:" + it["text"] + str(it["act"]))
+        else:
+            for s in it["sentences"]:
+                w = wav_for(it["voice"], s, ov)[1]
+                ids.append(w.name + (f":{w.stat().st_size}" if w.name.startswith("ov_") and w.exists() else ""))
+    return hashlib.md5("\n".join(ids).encode()).hexdigest()
+
+
 def main():
     items = parse()
     ov = overrides()
@@ -67,9 +88,7 @@ def main():
                 g = pending_gap or (GAP_SENT if j > 0 else GAP_LINE)
                 sil(g); t += g
             pending_gap = 0.0
-            spoken = reading(s)
-            key = hashlib.md5(json.dumps([spoken, v], ensure_ascii=False).encode()).hexdigest()[:16]
-            w = ov.get((it["voice"], s)) or build / "tts" / f"{key}.wav"
+            spoken, w = wav_for(it["voice"], s, ov)
             if not w.exists():
                 say(spoken, v, w)
             with wave.open(str(w)) as f:
@@ -79,6 +98,7 @@ def main():
             pcm.append(data); t += sec
     sil(TAIL); t += TAIL
     timeline["total"] = round(t, 3)
+    timeline["source"] = source_hash(items, ov)
     for c in timeline["cues"]:
         i = c["at_index"]
         c["start"] = timeline["sentences"][i]["start"] if i < len(timeline["sentences"]) else t

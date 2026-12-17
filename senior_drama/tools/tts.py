@@ -1,6 +1,6 @@
 # VOICEVOX CORE（オフライン）で台詞・語りをWAVにする。声の一式は ../../genba_karute_shorts/vv を共用
 from pathlib import Path
-VV = Path(__file__).resolve().parents[2] / "genba_karute_shorts" / "vv"
+from ep import VV
 _syn = None
 
 def synth():

@@ -1,7 +1,9 @@
-# 台本（../scripts/ep01_taishokukin_kakeibo.md）を、話者つきの文の並びに分ける
+# 台本（episode.json の script）を、話者つきの文の並びに分ける
 import re
 from pathlib import Path
-SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "ep01_taishokukin_kakeibo.md"
+from ep import SCRIPT, CONF
+# （ ）の注記にこの言葉があれば、その台詞は語りの声で読む（手紙・ノートを読み上げる場面など）。回ごとに episode.json の narrator_notes で足せる
+NARRATOR_NOTES = ["の手紙", "母の言葉", "を読んで", "に書きながら"] + CONF.get("narrator_notes", [])
 
 def parse():
     md = SCRIPT.read_text()
@@ -24,7 +26,7 @@ def parse():
         if n:
             note, text = n.group(1), n.group(2)
         voice = speaker
-        if "ハツの手紙" in note or "母の言葉" in note or "ノートを読んで" in note or "家計簿に書きながら" in note:
+        if any(w in note for w in NARRATOR_NOTES):
             voice = "語り"   # 和子が読み上げる・書く台詞は語りの声で静かに
         sents = [s for s in re.split(r"(?<=[。？！])(?![」』])|(?<=[。？！][」』])", text) if s.strip()]
         items.append({"type": "line", "speaker": speaker, "voice": voice, "note": note,

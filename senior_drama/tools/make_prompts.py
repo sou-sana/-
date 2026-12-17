@@ -1,7 +1,7 @@
 # images.json から、ユーザーが画像サイトに貼るプロンプト集（画像プロンプト_ep01.txt）を作る
 import json, re
 from pathlib import Path
-root = Path(__file__).parent
+from ep import EP as root, CONF
 d = json.loads((root / "images.json").read_text())
 C = d["characters"]
 def expand(en):
@@ -9,7 +9,7 @@ def expand(en):
         en = re.sub(rf"\b{k}\b", v, en, count=1)
         en = re.sub(rf"\b{k}\b", v.split(",")[0].split(" a ")[0], en)
     return en
-out = ["第1話「退職金と40年の家計簿」画像プロンプト（漫画調・16:9）", "",
+out = [f"{CONF.get('label', CONF['id'])}「{CONF['title_card']}」画像プロンプト（漫画調・16:9）", "",
        "【作り方】",
        "・げんばのカルテのときと同じサイトでOK。縦横比は16:9（横長）を選ぶ",
        "・プロンプトは英語のまま、1枚ずつ丸ごと貼る",
@@ -26,5 +26,5 @@ for im in d["images"]:
         continue
     out += ["──────────────────────────────", f"{im['id']}（優先{im['pri']}）{im['jp']}", "──────────────────────────────",
             f"{expand(im['en'])} {d['style']}", ""]
-(root / "画像プロンプト_ep01.txt").write_text("\n".join(out))
+(root / f"画像プロンプト_{CONF['id']}.txt").write_text("\n".join(out))
 print(sum(1 for i in d["images"] if i["en"]), "prompts")

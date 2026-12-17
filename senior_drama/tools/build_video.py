@@ -5,18 +5,19 @@ import hashlib, json, re, subprocess, sys, textwrap
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
-root = Path(__file__).parent
-build = root / "build"
+from ep import EP as root, BUILD as build, CONF, TOOLS
 DRAFT = "--draft" in sys.argv
 W, H = (1280, 720) if DRAFT else (1920, 1080)
 FPS = 30
 FADE = 0.4
 ZOOM = 0.05
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
-TITLE = "退職金と40年の家計簿"
-SPEAKER_COLOR = {"正雄": "&H0060A0FF&", "修二": "&H00F0C060&", "真由美": "&H00B070F0&", "美穂": "&H0080E0A0&",
-                 "典子": "&H00A0E0FF&", "職員": "&H00E0E0E0&", "三浦弁護士": "&H00E0C0A0&", "ハツ": "&H00D0D0D0&", "和子": "&H0080D8FF&"}
-DISPLAY_NAME = {"三浦弁護士": "三浦"}
+TITLE = CONF["title_card"]
+from ep import voices
+_PALETTE = ["&H0060A0FF&", "&H00F0C060&", "&H00B070F0&", "&H0080E0A0&", "&H00A0E0FF&", "&H00E0C0A0&"]
+_V = voices()
+SPEAKER_COLOR = {k: v.get("color", _PALETTE[i % len(_PALETTE)]) for i, (k, v) in enumerate(_V.items())}   # 名前の色は voices.json の color
+DISPLAY_NAME = {k: v["display"] for k, v in _V.items() if "display" in v}
 
 def run(cmd):
     subprocess.run(cmd, check=True)
@@ -148,8 +149,8 @@ for i, x in enumerate(sents):
 # 5) BGM と合成
 bgm = build / "bgm.wav"
 if not bgm.exists():
-    run([sys.executable, str(root / "make_piano_bgm.py"), f"{total:.3f}", str(bgm)])
-out = root / "outputs" / ("ep01_draft.mp4" if DRAFT else "ep01_退職金と40年の家計簿.mp4")
+    run([sys.executable, str(TOOLS / "make_piano_bgm.py"), f"{total:.3f}", str(bgm)])
+out = root / "outputs" / (f"{CONF['id']}_draft.mp4" if DRAFT else f"{CONF['output_name']}.mp4")
 out.parent.mkdir(exist_ok=True)
 fc = (f"[0:v]ass={build/'subs.ass'}:fontsdir=/usr/share/fonts/opentype/noto,format=yuv420p[v];"
       "[1:a]loudnorm=I=-16:TP=-2:LRA=11,aresample=48000,aformat=channel_layouts=stereo[va];"

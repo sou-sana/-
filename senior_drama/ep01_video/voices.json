@@ -1,5 +1,5 @@
 {
-  "_note": "声の割り当て。和子・語りは九州そら（ユーザーが聞き比べでAに決定、2026-12-17）。ほかの役は仮。style_id は VOICEVOX の対応表",
+  "_note": "声の割り当て。和子・語りは九州そら（ユーザーが聞き比べでAに決定、2026-12-17）。ほかの役は仮。style_id は VOICEVOX の対応表。color は字幕の名前の色（ASSの&H00BBGGRR&）、display は字幕に出す名前",
   "語り": {
     "name": "九州そら",
     "style_id": 16,
@@ -12,62 +12,72 @@
     "style_id": 16,
     "speed": 0.94,
     "pitch": -0.05,
-    "intonation": 1.0
+    "intonation": 1.0,
+    "color": "&H0080D8FF&"
   },
   "正雄": {
     "name": "麒ヶ島宗麟",
     "style_id": 53,
     "speed": 0.95,
     "pitch": -0.02,
-    "intonation": 1.05
+    "intonation": 1.05,
+    "color": "&H0060A0FF&"
   },
   "修二": {
     "name": "剣崎雌雄",
     "style_id": 21,
     "speed": 1.0,
     "pitch": 0.0,
-    "intonation": 1.05
+    "intonation": 1.05,
+    "color": "&H00F0C060&"
   },
   "真由美": {
     "name": "後鬼",
     "style_id": 27,
     "speed": 1.0,
     "pitch": 0.0,
-    "intonation": 1.15
+    "intonation": 1.15,
+    "color": "&H00B070F0&"
   },
   "美穂": {
     "name": "冥鳴ひまり",
     "style_id": 14,
     "speed": 1.0,
     "pitch": 0.0,
-    "intonation": 1.0
+    "intonation": 1.0,
+    "color": "&H0080E0A0&"
   },
   "典子": {
     "name": "波音リツ",
     "style_id": 9,
     "speed": 1.0,
     "pitch": 0.0,
-    "intonation": 1.1
+    "intonation": 1.1,
+    "color": "&H00A0E0FF&"
   },
   "職員": {
     "name": "東北イタコ",
     "style_id": 109,
     "speed": 1.0,
     "pitch": 0.0,
-    "intonation": 1.0
+    "intonation": 1.0,
+    "color": "&H00E0E0E0&"
   },
   "三浦弁護士": {
     "name": "四国めたん",
     "style_id": 2,
     "speed": 1.0,
     "pitch": -0.03,
-    "intonation": 1.0
+    "intonation": 1.0,
+    "color": "&H00E0C0A0&",
+    "display": "三浦"
   },
   "ハツ": {
     "name": "後鬼",
     "style_id": 27,
     "speed": 0.8,
     "pitch": -0.08,
-    "intonation": 0.8
+    "intonation": 0.8,
+    "color": "&H00D0D0D0&"
   }
 }

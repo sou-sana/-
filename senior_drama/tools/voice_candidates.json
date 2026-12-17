@@ -1,0 +1,19 @@
+{
+  "_note": "聞き比べに使う無料の声（VOICEVOX）。商用OK・クレジット「VOICEVOX:名前」。No.7（商用は事前確認）・もち子さん（音声作品は対象外）は入れない。後鬼は企業が関わる場合は事前確認",
+  "female": {
+    "九州そら": {"style_id": 16, "speed": 0.96, "pitch": -0.05, "intonation": 0.90},
+    "東北イタコ": {"style_id": 109, "speed": 0.96, "pitch": -0.05, "intonation": 0.90},
+    "冥鳴ひまり": {"style_id": 14, "speed": 0.96, "pitch": -0.05, "intonation": 0.90},
+    "波音リツ": {"style_id": 9, "speed": 0.96, "pitch": -0.05, "intonation": 0.90},
+    "後鬼": {"style_id": 27, "speed": 0.96, "pitch": -0.05, "intonation": 0.90},
+    "四国めたん": {"style_id": 2, "speed": 0.96, "pitch": -0.05, "intonation": 0.90}
+  },
+  "male": {
+    "麒ヶ島宗麟": {"style_id": 53, "speed": 0.95, "pitch": -0.02, "intonation": 1.05},
+    "青山龍星": {"style_id": 13, "speed": 0.97, "pitch": -0.03, "intonation": 0.95},
+    "青山龍星しっとり": {"style_id": 84, "speed": 0.97, "pitch": -0.03, "intonation": 0.95},
+    "玄野武宏": {"style_id": 11, "speed": 0.97, "pitch": -0.05, "intonation": 0.90},
+    "剣崎雌雄": {"style_id": 21, "speed": 1.00, "pitch": 0.00, "intonation": 1.05},
+    "雀松朱司": {"style_id": 52, "speed": 0.97, "pitch": -0.02, "intonation": 0.95}
+  }
+}

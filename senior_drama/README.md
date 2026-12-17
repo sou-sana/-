@@ -45,4 +45,4 @@
 3. **タイトルの競合チェック（Claude in Chrome）**：`title_check_chrome.md` の依頼文で、同じタイトル・台詞・反撃で検索してもらう。結果は `youtube_market_research/title_competition_<回>_<日付>.md` に記録する
 4. 結果を見て、反撃の一手・タイトルの先頭20字・冒頭3秒を直す
 5. 台本を確定する
-6. 動画づくり（`ep01_video/` の仕組みを使う）
+6. 動画づくり：`python3 tools/new_episode.py epNN <台本名>` で回のフォルダを作り、スキル `.claude/skills/senior-drama/` の工程（声 → 音声 → 聞いて直す → 画像 → ユーザーの「出力して」→ 本番）と確認（`tools/check_episode.py`）を毎回同じ順で踏む

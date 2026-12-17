@@ -1,16 +1,17 @@
 # 引き継ぎメモ（シニア向け朗読ドラマ）
 
-新しいセッションでは、まずこのファイルを読む。最終更新：2026-12-17。
+新しいセッションでは、まずこのファイルを読む。作り方と確認の手順はスキル `.claude/skills/senior-drama/`（状態はこのファイル、手順はスキル）。最終更新：2026-12-17。
 
 ## 作業の保存場所
-- 既定ブランチ `claude/genba-carte-short-video-pvzz84`（GitHub `sou-sana/-`）に統合済み（2026-12-17）。新しいセッションでは、そのまま読める。
+- 既定ブランチ `claude/genba-carte-short-video-pvzz84`（GitHub `sou-sana/-`）には決定稿（c37bc9f）まで統合済み。それ以降（タイトル確定・読みの直し・スキル化）は作業ブランチ `claude/keen-cerf-d6hrs9` だけにある。
 - 作業したブランチは `claude/keen-cerf-d6hrs9`。新しいセッションで作業したら、その成果も既定ブランチに統合する（統合はユーザーの許可を得てから）。
 
 ## 読む順番
 1. `youtube_market_research/README.md`：調査記録の一覧と「決まっていること」（ユーザーの回答・方針）
 2. `senior_drama/README.md`：台本の型
 3. `youtube_market_research/story_types_and_thumbnails_2026-12-17.md`：物語の型（心理＋推理＋社会派）と人気サムネ30本の分析
-4. `senior_drama/scripts/ep01_taishokukin_kakeibo.md`：第1話の台本（第2稿）
+4. `senior_drama/scripts/ep01_taishokukin_kakeibo.md`：第1話の台本（決定稿＋直し）
+5. `.claude/skills/senior-drama/SKILL.md`：毎回同じ工程と確認（14工程と関門、check_episode.py）
 
 ## ユーザーとの約束
 - **タイトルを決める前に、必ず Claude in Chrome で同じタイトルの競合を検索してもらう**（手順と依頼文は `senior_drama/title_check_chrome.md`）。反撃の中身はタイトルの先頭20字に入れ、冒頭3秒で予告する。
@@ -25,19 +26,20 @@
 - 第1話の台本は第4稿。競合調査（`youtube_market_research/title_competition_ep01_2026-12-17.md`）を受けて、反撃を「40年分の明細書（家事40年分 7772万円）」に作り直した。2回目の競合調査で、タイトルの先頭を「タダ飯食らいが」＋「義母の七回忌」に変えた。3回目の競合調査でタイトルを確定：義母の七回忌で「タダ飯食らい」と笑った夫…妻が親族の前で開いた家計簿。夫の弟の借金412万円を8年間返していたのは――（「正体」は富豪ものの言葉なので使わない）。軸は「退職金1000万」「8年分の412万円の謎」「開けていない義母の手紙」。サムネは左右分割の前後型。
 - 第2稿で挙げた詰める候補7点は、第3稿ですべて反映済み（台本末尾の改訂履歴を参照）。制度の記述は日本年金機構のページで確認済み。
 
-## 動画づくりの状態（`senior_drama/ep01_video/`、手順は同フォルダの README）
-- 仕組みは完成。台本 → 一文ずつ音声合成（VOICEVOX、約35分）→ 画像40枚の切り替え＋字幕＋BGM → mp4。サムネも自動。
-- 仮動画 `outputs/ep01_draft.mp4`（仮の声・仮画像）を作ってユーザーに渡した。mp4 は git に入れていない（作り直せる）。
+## 動画づくりの状態（`senior_drama/ep01_video/`）
+- 2026-12-17 スキル化：道具を全部の回で共用の `senior_drama/tools/` に移し、回ごとの設定は `ep01_video/` の episode.json・voices.json・readings.json・images.json に分けた。確認は `python3 ../tools/check_episode.py`（回のフォルダで）。新しい回は `python3 tools/new_episode.py epNN <台本名>`
+- 音声は最新の台本で作り直し済み（36.3分）。目次・幕見出しの時刻と音声クレジットを実測に合わせた（sync_description.py）。check_episode.py：script・audio とも ✗0件、△は画像未着のみ
+- 仮動画 `outputs/ep01_draft.mp4` は古い台本のもの（タイトル確定前）。mp4 は git に入れていない
+- 決まったこと：語り・和子＝九州そら（語りの話速 0.96）、正雄＝麒ヶ島宗麟。読みの直し：金→カネ（言い回しごと）、和子→かずこ、助詞「は」→わ（共通の規則）
 - ユーザー待ち：
-  1. 和子（語り）の声は A 九州そら に決定（2026-12-17）。
-  1c. 正雄の声は麒ヶ島宗麟のまま（ユーザーが聞き比べで1に決定）。片言に聞こえる箇所は、ユーザーが VOICEVOX エディタで直す：`python3 make_voicevox_fix.py 正雄` で作った `voicevox_fix/正雄/台詞.txt` を読み込み、直したWAVを連番つきで `voicevox_fix/正雄/wav/` に置けば build_audio.py が自動で使う
-  1b. ユーザーが仮動画を聞いて、読み間違い・テンポ・イントネーションの直しを伝えてくる。**それまで動画・サムネを書き出さない**（ユーザーの指示）。直しは `readings.json`（読み）・`voices.json`（話速など）・必要なら台本で行う
-  2. 画像：`画像プロンプト_ep01.txt` で作り、`images/01.png` などとして受け取る（優先A 25枚から）
-- 画像と声がそろったら：`python3 build_audio.py && python3 build_video.py && python3 make_thumbnail.py`。サムネの名前札の位置は実際の画像を見て直す。
+  1. 読み間違い・テンポ・イントネーションの追加の指摘。**ユーザーが「出力して」と言うまで、動画・サムネを書き出さない**
+  2. 正雄の片言はユーザーが VOICEVOX エディタで直す：`voicevox_fix/正雄/台詞.txt` を読み込み、直したWAVを連番つきで `voicevox_fix/正雄/wav/` に置く → build_audio.py が自動で差し替える
+  3. 画像：`画像プロンプト_ep01.txt` で作り、`images/01.png` などとして受け取る（優先Aから）
+- そろったら：build_audio → sync_description → check_episode audio →（「出力して」のあと）build_video → make_thumbnail → check_episode video。サムネの名前札の位置は実際の画像を見て直す
 
 ## 次にやること（候補）
-- 仮動画を聞いてもらい、読み間違い・間・声の割り当てを直す（`readings.json`・`voices.json`）。
-- ep02の題材決め。
+- 指摘をもらい、読み・間・声を直す（スキルの production.md「直し方」）。
+- ep02：スキルの工程1から（同じテーマで反撃の型を変える。候補：「お義母さんの介護、今日で退職します」、子どもたち全員が母の側につく、夫の死後に見つかった隠し口座）。
 
 ## ユーザー側で保留していること
 - 声（女性の声）を聞いて選ぶ。
