@@ -1,13 +1,73 @@
 {
-  "_note": "声の割り当て（仮）。和子の声はユーザーが聞き比べて決める。style_id は VOICEVOX の対応表（genba_karute_shorts/vv/models の vvm）",
-  "語り":     {"name": "九州そら",   "style_id": 16,  "speed": 0.92, "pitch": -0.05, "intonation": 0.90},
-  "和子":     {"name": "九州そら",   "style_id": 16,  "speed": 0.94, "pitch": -0.05, "intonation": 1.00},
-  "正雄":     {"name": "麒ヶ島宗麟", "style_id": 53,  "speed": 0.95, "pitch": -0.02, "intonation": 1.05},
-  "修二":     {"name": "剣崎雌雄",   "style_id": 21,  "speed": 1.00, "pitch": 0.00,  "intonation": 1.05},
-  "真由美":   {"name": "後鬼",       "style_id": 27,  "speed": 1.00, "pitch": 0.00,  "intonation": 1.15},
-  "美穂":     {"name": "冥鳴ひまり", "style_id": 14,  "speed": 1.00, "pitch": 0.00,  "intonation": 1.00},
-  "典子":     {"name": "波音リツ",   "style_id": 9,   "speed": 1.00, "pitch": 0.00,  "intonation": 1.10},
-  "職員":     {"name": "東北イタコ", "style_id": 109, "speed": 1.00, "pitch": 0.00,  "intonation": 1.00},
-  "三浦弁護士": {"name": "四国めたん", "style_id": 2, "speed": 1.00, "pitch": -0.03, "intonation": 1.00},
-  "ハツ":     {"name": "後鬼",       "style_id": 27,  "speed": 0.80, "pitch": -0.08, "intonation": 0.80}
+  "_note": "声の割り当て。和子・語りは九州そら（ユーザーが聞き比べでAに決定、2026-12-17）。ほかの役は仮。style_id は VOICEVOX の対応表",
+  "語り": {
+    "name": "九州そら",
+    "style_id": 16,
+    "speed": 0.92,
+    "pitch": -0.05,
+    "intonation": 0.9
+  },
+  "和子": {
+    "name": "九州そら",
+    "style_id": 16,
+    "speed": 0.94,
+    "pitch": -0.05,
+    "intonation": 1.0
+  },
+  "正雄": {
+    "name": "麒ヶ島宗麟",
+    "style_id": 53,
+    "speed": 0.95,
+    "pitch": -0.02,
+    "intonation": 1.05
+  },
+  "修二": {
+    "name": "剣崎雌雄",
+    "style_id": 21,
+    "speed": 1.0,
+    "pitch": 0.0,
+    "intonation": 1.05
+  },
+  "真由美": {
+    "name": "後鬼",
+    "style_id": 27,
+    "speed": 1.0,
+    "pitch": 0.0,
+    "intonation": 1.15
+  },
+  "美穂": {
+    "name": "冥鳴ひまり",
+    "style_id": 14,
+    "speed": 1.0,
+    "pitch": 0.0,
+    "intonation": 1.0
+  },
+  "典子": {
+    "name": "波音リツ",
+    "style_id": 9,
+    "speed": 1.0,
+    "pitch": 0.0,
+    "intonation": 1.1
+  },
+  "職員": {
+    "name": "東北イタコ",
+    "style_id": 109,
+    "speed": 1.0,
+    "pitch": 0.0,
+    "intonation": 1.0
+  },
+  "三浦弁護士": {
+    "name": "四国めたん",
+    "style_id": 2,
+    "speed": 1.0,
+    "pitch": -0.03,
+    "intonation": 1.0
+  },
+  "ハツ": {
+    "name": "後鬼",
+    "style_id": 27,
+    "speed": 0.8,
+    "pitch": -0.08,
+    "intonation": 0.8
+  }
 }
