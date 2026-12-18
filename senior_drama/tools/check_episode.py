@@ -73,7 +73,8 @@ def check_readings():
             continue
         spoken = reading(t)
         try:
-            kana = re.sub(r"[/'_、？！。]", "", s.create_audio_query(spoken, V[voice]["style_id"]).kana)
+            raw = s.create_audio_query(spoken, V[voice]["style_id"]).kana
+            kana = re.sub(r"[/'_、？！。]", "", raw)
         except Exception as e:
             os.dup2(saved, 2); ng(f"読みを作れない：{t}（{e}）"); os.dup2(null, 2); continue
         n += 1
@@ -86,6 +87,8 @@ def check_readings():
                 rest = rest.replace(w, "")
             if "金" in rest:
                 chk(f"「金」がキン：{t}　（カネなら readings.json に言い回しごと足す）")
+        if re.search(r"ワ'?ワ", raw):   # 区切り（/ 、）をまたがない「ワワ」＝笑い声などの読み違い
+            ng(f"笑い声などが「ワワ」と読まれている：{t}　→ readings にカタカナで足す（例：ははは→ハハハ）")
         if re.search(r"ハ[ネナヨサ](?![ア-ン])", kana) and re.search(r"は[ねなよさ]", spoken):
             chk(f"助詞の「は」がハ？：{t}")
     os.dup2(saved, 2)
