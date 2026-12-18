@@ -24,5 +24,8 @@ with open(d / "対応表.csv", "w", newline="") as f:
         w.writerow([f"{i:03d}", s, reading(s)])
 v = json.loads((root / "voices.json").read_text())[role]
 (d / "設定.txt").write_text(
-    f"キャラクター：{v['name']}（style_id {v['style_id']}）\n話速 {v['speed']}／音高 {v['pitch']}／抑揚 {v['intonation']}／音量 1.0／開始無音 0.1／終了無音 0.1\n")
+    f"キャラクター：{v['name']}（style_id {v['style_id']}）\n話速 {v['speed']}／音高 {v['pitch']}／抑揚 {v['intonation']}／音量 1.0／開始無音 0.1／終了無音 0.1\n"
+    "\n台詞.txt は「読ませるための文」です。正しく読ませるため、表記を変えてあります（例：一千万はな→一千万わな、金→カネ）。\n"
+    "動画の字幕と台本は、正しい表記（一千万はな・金）のまま出ます。台詞.txt の表記は直さなくて大丈夫です。\n"
+    "元の正しい文は 対応表.csv の「台本の文」の列にあります。\n")
 print(role, len(seen), "文 ->", d)
