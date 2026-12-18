@@ -26,7 +26,7 @@
 | `sync_description.py` | 台本の幕見出しの時刻・概要欄の目次・長さ・音声クレジットを実測に合わせる。build_audio のあと毎回 |
 | `listen_sheet.py 語り 和子 修二,真由美,…` | 聞き直し用：役ごとに文だけをつないだmp3（listen/、gitに入れない）と番号つきの聞き直しシート。ユーザーは「修二3」のように番号で伝える |
 | `import_fix.py <役> <WAV…>` | ユーザーが直して送ってきたWAVを番号で取り込み（前回と同じ中身は飛ばす）→ 音声を作り直し → 確認 → 前後つきの試聴用mp3。届いたら毎回これ |
-| `make_voicevox_fix.py <役>` | その役の台詞を読み直し済みの形で `voicevox_fix/<役>/台詞.txt`・対応表.csv に書き出す（ユーザーがエディタに読み込む） |
+| `make_voicevox_fix.py <役>` | その役の台詞を読み直し済みの形で `voicevox_fix/<役>/<回>_<役>_台詞（声・話速・抑揚・音高）.txt`（ファイル名に設定が見えるので取り違えにくい）・対応表.csv に書き出す（ユーザーがエディタに読み込む） |
 | `make_prompts.py` | images.json → `画像プロンプト_<id>.txt`（ユーザーが画像サイトに貼る） |
 | `build_video.py --draft` / `build_video.py` | 仮動画（1280x720・動きなし）／本番（1920x1080・5%ズーム）。BGMは make_piano_bgm.py（外部素材なし） |
 | `make_thumbnail.py` | episode.json の thumbnail → `outputs/thumbnail_<id>.jpg`（左右分割の前後型、下に数字の帯） |

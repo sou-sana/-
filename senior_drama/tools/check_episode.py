@@ -189,7 +189,7 @@ def check_audio():
             now = {t for v_, t in sents if v_ == d.name}
             gone = [r["番号"] for r in rows if r["台本の文"] not in now]
             if gone:
-                ng(f"{d.name}の対応表が古い（台本から消えた文：{','.join(gone[:8])}）→ make_voicevox_fix.py {d.name} で作り直し、ユーザーに新しい台詞.txtを渡す")
+                ng(f"{d.name}の対応表が古い（台本から消えた文：{','.join(gone[:8])}）→ make_voicevox_fix.py {d.name} で作り直し、ユーザーに新しい台詞のtxtを渡す")
     # 画像の表示時間
     spec, res = anchors()
     if all(k == 1 for _, k in res):
