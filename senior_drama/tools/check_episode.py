@@ -159,6 +159,28 @@ def check_audio():
         for d in sorted(p for p in fx.iterdir() if p.is_dir()):
             wavs = list((d / "wav").glob("*.wav")) if (d / "wav").exists() else []
             ok(f"{d.name}の差し替え音声 {len(wavs)}本（voicevox_fix/{d.name}/wav）")
+            # 1つのWAVに1文だけか（2文以上入れると字幕と音声がずれ、次の文が二重に流れる）
+            import wave as _w
+            from build_audio import overrides, wav_for
+            nrows = sum(1 for _ in open(d / "対応表.csv", encoding="utf-8")) - 1 if (d / "対応表.csv").exists() else 0
+            for w in wavs:
+                m = re.match(r"^0*(\d+)", w.name)
+                if not m or not 1 <= int(m.group(1)) <= nrows:
+                    ng(f"{w.name}：先頭に対応表の番号（001〜{nrows:03d}）がないので使われない")
+                elif len(re.findall(r"[。？！]", re.sub(r"[。？！…]+$", "", w.stem))) >= 1:
+                    ng(f"{w.name}：ファイル名に2文以上の文が見える → 1つの書き出しに1文だけにする")
+            for (role, sent), conv in overrides().items():
+                if role != d.name:
+                    continue
+                tts = wav_for(role, sent, {})[1]
+                if not tts.exists():
+                    continue
+                dur = lambda p: (lambda f: f.getnframes() / f.getframerate())(_w.open(str(p)))
+                a, b = dur(conv), dur(tts)
+                if a > b * 1.8 + 0.5:
+                    ng(f"{conv.name[-7:-4]}番：{a:.1f}秒（元は{b:.1f}秒）。2文以上入っている → 1つの書き出しに1文だけにする：{sent[:20]}")
+                elif a > b * 1.25 + 0.3:
+                    chk(f"{conv.name[-7:-4]}番：{a:.1f}秒（元は{b:.1f}秒）。長い。2文入っていないか聞いて確かめる：{sent[:20]}")
             import csv
             rows = list(csv.DictReader((d / "対応表.csv").open(encoding="utf-8"))) if (d / "対応表.csv").exists() else []
             now = {t for v_, t in sents if v_ == d.name}
