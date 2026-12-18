@@ -1,5 +1,5 @@
 # 全文を一文ずつ合成し、間を入れて1本の voice.wav にする。タイミングは build/timeline.json
-import hashlib, json, wave
+import hashlib, re, json, wave
 from pathlib import Path
 from parse_script import parse
 from tts import say
@@ -56,7 +56,7 @@ def source_hash(items=None, ov=None):
     ids = []
     for it in items:
         if it["type"] == "cue":
-            ids.append("cue:" + it["text"] + str(it["act"]))
+            ids.append("cue:" + it["text"] + re.sub(r"（[0-9:]+〜[0-9:]+）", "", str(it["act"])))   # 幕見出しの時刻は sync_description が書き換えるので除く
         else:
             for s in it["sentences"]:
                 w = wav_for(it["voice"], s, ov)[1]
