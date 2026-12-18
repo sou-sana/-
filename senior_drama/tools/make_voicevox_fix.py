@@ -8,7 +8,8 @@ from pathlib import Path
 from parse_script import parse
 from build_audio import reading
 role = sys.argv[1]
-from ep import EP as root
+from ep import EP as root, CONF
+EP_ID = CONF['id']
 d = root / "voicevox_fix" / role
 d.mkdir(parents=True, exist_ok=True)
 seen = []
@@ -28,6 +29,11 @@ v = json.loads((root / "voices.json").read_text())[role]
     "\n台詞.txt は「読ませるための文」です。正しく読ませるため、表記を変えてあります（例：一千万はな→一千万わな、金→カネ）。\n"
     "動画の字幕と台本は、正しい表記（一千万はな・金）のまま出ます。台詞.txt の表記は直さなくて大丈夫です。\n"
     "元の正しい文は 対応表.csv の「台本の文」の列にあります。\n"
+    f"\n【役ごとに分ける】設定（話速・抑揚など）が混ざらないように、役ごとに別のプロジェクトにする。\n"
+    f"・VOICEVOXで「新規プロジェクト」→ この台詞.txt を読み込む →「{EP_ID}_{role}.vvproj」の名前で保存\n"
+    f"・上の数値でプリセット「{role}」を作り、全部の行に当てる（作業のたびにこのプロジェクトを開く）\n"
+    f"・書き出し先のフォルダも役ごとに分け（例：書き出し_{role}）、送るときも役ごとに分ける\n"
+    f"・番号は役ごとに001から始まる。ファイル名の本文で、どの役の何番かをこちらで確かめ、違う役のものは取り込まない\n"
     "\n【書き出し】1つの書き出しに1文だけ。台詞.txt の行を消したり足したりしない（番号がずれる）。\n"
-    "ファイル名の先頭は台詞.txt の行番号（001など）。VOICEVOXの「全部書き出し」なら行ごとに番号つきで出るので、直した文のファイルだけを wav/ に置けばよい。\n")
+    "ファイル名の先頭は台詞.txt の行番号（001など）。VOICEVOXの「ファイル→音声書き出し」なら行ごとに番号つきで出るので、直した文のファイルだけを wav/ に置けばよい。\n")
 print(role, len(seen), "文 ->", d)
