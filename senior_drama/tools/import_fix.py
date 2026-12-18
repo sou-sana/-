@@ -1,0 +1,54 @@
+# ユーザーがVOICEVOXエディタで直して送ってきたWAVを取り込み、音声を作り直し、確認し、前後つきの試聴用を作る
+# usage（回のフォルダで）：python3 ../tools/import_fix.py 正雄 <WAV> [<WAV> ...]
+#   ファイル名の先頭（アップロードで付く「xxxxxxxx-」は無視）の番号＝対応表の番号
+#   出力：voicevox_fix/<役>/wav/NNN_<文の頭>.wav、voice_samples/<役>/差し替え確認_<番号…>.mp3
+import csv, filecmp, json, re, shutil, subprocess, sys, tempfile
+from pathlib import Path
+from ep import EP, TOOLS, BUILD
+
+role, files = sys.argv[1], [Path(p) for p in sys.argv[2:]]
+d = EP / "voicevox_fix" / role
+rows = list(csv.DictReader((d / "対応表.csv").open(encoding="utf-8")))
+wav = d / "wav"; wav.mkdir(parents=True, exist_ok=True)
+done = []
+for f in files:
+    m = re.match(r"^(?:[0-9a-f]{8}-)?0*(\d+)", f.name)
+    if not m or not 1 <= int(m.group(1)) <= len(rows):
+        print("✗ 番号が読めない・対応表にない：", f.name); continue
+    n = int(m.group(1)); sent = rows[n - 1]["台本の文"]
+    head = re.sub(r"[^\w]", "", sent)[:10]
+    old = sorted(wav.glob(f"{n:03d}_*.wav"))
+    if old and filecmp.cmp(old[0], f, shallow=False):
+        print(f"＝ {n:03d} 前回と同じ中身（変更なし）：{sent}"); continue
+    for o in old:
+        o.unlink()
+    dst = wav / f"{n:03d}_{head}.wav"
+    shutil.copyfile(f, dst)
+    print(f"{'更新' if old else '新規'} {n:03d}：{sent}")
+    done.append((n, sent))
+
+run = lambda *a: subprocess.run([sys.executable, str(TOOLS / a[0]), *a[1:]], cwd=EP, check=True,
+                                 stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True).stdout
+print(run("build_audio.py").strip().splitlines()[-1])
+run("sync_description.py")
+r = subprocess.run([sys.executable, str(TOOLS / "check_episode.py"), "audio"], cwd=EP, capture_output=True, text=True).stdout
+print("\n".join(l for l in r.splitlines() if l[:1] in "✗△" or "差し替え" in l or l.startswith("結果")))
+
+if done:
+    tl = json.loads((BUILD / "timeline.json").read_text())["sentences"]
+    out = EP / "voice_samples" / role; out.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as t:
+        parts = []
+        for n, sent in done:
+            for i, x in enumerate(tl):
+                if x["speaker"] == role and x["text"] == sent:
+                    a = tl[max(0, i - 2)]["start"] - 0.3; b = tl[min(len(tl) - 1, i + 1)]["end"] + 0.3
+                    p = f"{t}/{len(parts)}.wav"
+                    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.2f}", "-to", f"{b:.2f}", "-i", str(BUILD / "voice.wav"), "-af", "apad=pad_dur=1.5", p], check=True)
+                    parts.append(p)
+                    print(f"  {n:03d} は {int(x['start']//60)}:{int(x['start']%60):02d}（{x['end']-x['start']:.2f}秒）")
+                    break
+        Path(f"{t}/l.txt").write_text("".join(f"file '{p}'\n" for p in parts))
+        mp3 = out / f"差し替え確認_{'_'.join(f'{n:03d}' for n, _ in done)}.mp3"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{t}/l.txt", "-ar", "44100", "-b:a", "128k", str(mp3)], check=True)
+    print("試聴用：", mp3)

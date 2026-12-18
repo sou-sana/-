@@ -24,6 +24,7 @@
 | `check_episode.py [script/audio/video]` | 毎回の確認（checks.md） |
 | `build_audio.py` | 台本 → 一文ずつ合成（キャッシュあり）→ `build/voice.wav`・`timeline.json`。直したWAVがあれば自動で差し替え |
 | `sync_description.py` | 台本の幕見出しの時刻・概要欄の目次・長さ・音声クレジットを実測に合わせる。build_audio のあと毎回 |
+| `import_fix.py <役> <WAV…>` | ユーザーが直して送ってきたWAVを番号で取り込み（前回と同じ中身は飛ばす）→ 音声を作り直し → 確認 → 前後つきの試聴用mp3。届いたら毎回これ |
 | `make_voicevox_fix.py <役>` | その役の台詞を読み直し済みの形で `voicevox_fix/<役>/台詞.txt`・対応表.csv に書き出す（ユーザーがエディタに読み込む） |
 | `make_prompts.py` | images.json → `画像プロンプト_<id>.txt`（ユーザーが画像サイトに貼る） |
 | `build_video.py --draft` / `build_video.py` | 仮動画（1280x720・動きなし）／本番（1920x1080・5%ズーム）。BGMは make_piano_bgm.py（外部素材なし） |
