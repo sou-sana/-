@@ -7,6 +7,7 @@ import csv, json, sys
 from pathlib import Path
 from parse_script import parse
 from build_audio import reading
+from tts import plain
 role = sys.argv[1]
 from ep import EP as root, CONF
 EP_ID = CONF['id']
@@ -21,13 +22,13 @@ for it in parse():
 with open(d / "対応表.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["番号", "台本の文", "VOICEVOXに読み込む文"])
     for i, s in enumerate(seen, 1):
-        w.writerow([f"{i:03d}", s, reading(s)])
+        w.writerow([f"{i:03d}", s, plain(reading(s))])
 v = json.loads((root / "voices.json").read_text())[role]
 # ファイル名に役と設定を入れる（読み込むときに、どの設定で作る台詞かが見える。役ごとの取り違え防止）
 TXT = f"{EP_ID}_{role}_台詞（{v['name']}・話速{v['speed']}・抑揚{v['intonation']}・音高{v['pitch']}）.txt"
 for old in list(d.glob("*台詞*.txt")):
     old.unlink()
-(d / TXT).write_text("\n".join(reading(s) for s in seen) + "\n")
+(d / TXT).write_text("\n".join(plain(reading(s)) for s in seen) + "\n")   # ｜（短い間）は「、」にして渡す
 (d / "設定.txt").write_text(
     f"キャラクター：{v['name']}（style_id {v['style_id']}）\n話速 {v['speed']}／音高 {v['pitch']}／抑揚 {v['intonation']}／音量 1.0／開始無音 0.1／終了無音 0.1\n"
     f"\n{TXT} は「読ませるための文」です。正しく読ませるため、表記を変えてあります（例：一千万はな→一千万わな、金→カネ）。\n"

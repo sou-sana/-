@@ -73,7 +73,7 @@ def check_readings():
             continue
         spoken = reading(t)
         try:
-            raw = s.create_audio_query(spoken, V[voice]["style_id"]).kana
+            raw = s.create_audio_query(spoken.replace("｜", "、"), V[voice]["style_id"]).kana
             kana = re.sub(r"[/'_、？！。]", "", raw)
         except Exception as e:
             os.dup2(saved, 2); ng(f"読みを作れない：{t}（{e}）"); os.dup2(null, 2); continue
