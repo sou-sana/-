@@ -62,6 +62,15 @@ def check_readings():
     import os
     null = os.open(os.devnull, os.O_WRONLY); saved = os.dup(2); os.dup2(null, 2)   # OpenJTalkの細かい警告を隠す
     names = CONF.get("names", {})
+    # 必ずこう読む語（readings_common.json と回の readings.json の "_must"）。名前と同じく、外れたら✗
+    import json as _j
+    must = {}
+    for p_ in (TOOLS / "readings_common.json", EP / "readings.json"):
+        if p_.exists():
+            must.update(_j.loads(p_.read_text()).get("_must", {}))
+    same_k = lambda k: k.replace("ウ", "オ").replace("エ", "イ")   # 長音の書き方の揺れ（ギョウ／ギョオ）をならす
+    from build_audio import overrides
+    ov = overrides()
     kin_ok = ("退職金", "借金", "年金", "預金", "貯金", "現金", "料金", "賃金", "金額", "金利", "返金", "送金", "入金",
               "頭金", "資金", "税金", "金曜", "給付金", "一時金", "保険金", "代金", "献金", "罰金", "金庫", "基金", "礼金", "敷金", "残金", "お金")
     seen, n = set(), 0
@@ -81,6 +90,12 @@ def check_readings():
         for name, yomi in names.items():
             if name in t and yomi not in kana:
                 ng(f"名前「{name}」が{yomi}と読まれていない：{t}　→ readings.json に足す")
+        for w, yomi in must.items():
+            if w in t:
+                if (voice, t) in ov:
+                    chk(f"「{w}」を含む文は、VOICEVOXで直した音声を使っている → {yomi}と読んでいるか耳で確かめる：{t}")
+                elif same_k(yomi) not in same_k(kana):
+                    ng(f"「{w}」が{yomi}と読まれていない：{t}　→ readings に足す")
         if "キン" in kana:
             rest = spoken   # 読み直し（readings）を当てたあとの文で見る
             for w in kin_ok:
@@ -92,7 +107,7 @@ def check_readings():
         if re.search(r"ハ[ネナヨサ](?![ア-ン])", kana) and re.search(r"は[ねなよさ]", spoken):
             chk(f"助詞の「は」がハ？：{t}")
     os.dup2(saved, 2)
-    ok(f"{n}文のカナを確認（名前 {len(names)}人：{'・'.join(names)}）")
+    ok(f"{n}文のカナを確認（名前 {len(names)}人：{'・'.join(names)}／必ずこう読む語 {len(must)}：{'・'.join(f'{k}={v}' for k, v in must.items())}）")
     if not names:
         ng("episode.json に names（登場人物の正しい読み・カタカナ）がない")
 
