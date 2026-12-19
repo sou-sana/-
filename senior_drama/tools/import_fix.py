@@ -13,6 +13,8 @@ d = EP / "voicevox_fix" / role
 rows = list(csv.DictReader((d / "対応表.csv").open(encoding="utf-8")))
 wav = d / "wav"; wav.mkdir(parents=True, exist_ok=True)
 norm = lambda t: re.sub(r"[\W_]", "", t)
+# 読み込む文は、あとで読みの直しを足すと変わる。台本の文か読み込む文のどちらかと合えば同じ文とみなす
+same = lambda r, head: norm(r["VOICEVOXに読み込む文"]).startswith(head) or norm(r["台本の文"]).startswith(head)
 others = {o.name: list(csv.DictReader((o / "対応表.csv").open(encoding="utf-8")))
           for o in (EP / "voicevox_fix").iterdir() if o.is_dir() and o.name != role and (o / "対応表.csv").exists()}
 
@@ -30,8 +32,8 @@ for f in files:
     head = text_in_name(f.name)
     if not head:
         print(f"✗ {f.name}：ファイル名に本文がないので、{role}の{n:03d}番かどうか確かめられない（取り込まない）"); continue
-    if not norm(rows[n - 1]["VOICEVOXに読み込む文"]).startswith(head):
-        who = [f"{o}の{k:03d}番" for o, rs in others.items() for k, r in enumerate(rs, 1) if k == n and norm(r["VOICEVOXに読み込む文"]).startswith(head)]
+    if not same(rows[n - 1], head):
+        who = [f"{o}の{k:03d}番" for o, rs in others.items() for k, r in enumerate(rs, 1) if k == n and same(r, head)]
         print(f"✗ {f.name}：{role}の{n:03d}番「{sent}」と本文が違う" + (f"。{who[0]}のファイルです（混ざっています）" if who else "") + "（取り込まない）"); continue
     short = re.sub(r"[^\w]", "", sent)[:10]
     old = sorted(wav.glob(f"{n:03d}_*.wav"))
