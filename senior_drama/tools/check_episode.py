@@ -92,7 +92,9 @@ def check_readings():
                 ng(f"名前「{name}」が{yomi}と読まれていない：{t}　→ readings.json に足す")
         for w, yomi in must.items():
             if w in t:
-                if (voice, t) in ov:
+                if (voice, t) in ov and t in CONF.get("heard_ok", []):
+                    pass   # ユーザーが耳で確かめてOKと言った文（episode.json の heard_ok）
+                elif (voice, t) in ov:
                     chk(f"「{w}」を含む文は、VOICEVOXで直した音声を使っている → {yomi}と読んでいるか耳で確かめる：{t}")
                 elif same_k(yomi) not in same_k(kana):
                     ng(f"「{w}」が{yomi}と読まれていない：{t}　→ readings に足す")
