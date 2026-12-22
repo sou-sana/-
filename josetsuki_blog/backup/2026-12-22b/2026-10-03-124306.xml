@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<entry xmlns="http://www.w3.org/2005/Atom"
+       xmlns:app="http://www.w3.org/2007/app">
+<id>tag:blog.hatena.ne.jp,2013:blog-genbanokarute-14945776032085478800-14945776032085490630</id>
+<link rel="edit" href="https://blog.hatena.ne.jp/genbanokarute/josetsuki-hokkaido.hateblo.jp/atom/entry/14945776032085490630"/>
+<link rel="alternate" type="text/html" href="https://josetsuki-hokkaido.hateblo.jp/entry/2026/10/03/124306"/>
+
+<author><name>genbanokarute</name></author>
+<title>お問い合わせ</title>
+<updated>2026-10-03T12:43:06+09:00</updated>
+<published>2026-10-03T12:43:06+09:00</published>
+<app:edited>2026-10-03T12:52:13+09:00</app:edited>
+<summary type="text">お問い合わせフォーム：こちらからお問い合わせください</summary>
+<content type="text/html">&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;お問い合わせフォーム：&lt;a href=&quot;https://forms.gle/kZF1TNaDFPEAgEZd6&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;こちらからお問い合わせください&lt;/a&gt;&lt;/p&gt;</content>
+<hatena:formatted-content type="text/html" xmlns:hatena="http://www.hatena.ne.jp/info/xmlns#">&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;お問い合わせフォーム：&lt;a href=&quot;https://forms.gle/kZF1TNaDFPEAgEZd6&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;こちらからお問い合わせください&lt;/a&gt;&lt;/p&gt;</hatena:formatted-content>
+
+<app:control>
+  <app:draft>no</app:draft>
+  <app:preview>no</app:preview>
+  
+</app:control>
+
+</entry>
