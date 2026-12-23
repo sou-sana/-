@@ -65,7 +65,7 @@ def image_file(im):
     iid = im.get("use", im["id"])
     if iid == "title":
         return title_card()
-    for ext in ("png", "jpg", "jpeg", "webp", "PNG", "JPG", "JPEG", "WEBP"):
+    for ext in ("mp4", "MP4", "png", "jpg", "jpeg", "webp", "PNG", "JPG", "JPEG", "WEBP"):   # 動く画像（mp4）があれば優先
         p = root / "images" / f"{iid}.{ext}"
         if p.exists():
             return p
@@ -83,6 +83,17 @@ for k, (a, im) in enumerate(shots):
     out = build / "clips" / f"{k:02d}_{key}.mp4"
     if not out.exists():
         frames = int(round(dur * FPS))
+        if f.suffix.lower() == ".mp4":
+            # 動く画像：音は捨てる。短ければ1.5倍までゆっくり再生し、まだ足りなければ最後のコマで止める
+            src = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)],
+                                       capture_output=True, text=True).stdout)
+            slow = min(max(dur / src, 1.0), 1.5)
+            vf = (f"setpts={slow:.4f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,"
+                  f"tpad=stop_mode=clone:stop_duration={max(0.0, dur - src * slow) + 1:.3f},trim=duration={dur:.3f},setpts=PTS-STARTPTS")
+            vf += f",fade=in:st=0:d={FADE},fade=out:st={dur-FADE:.3f}:d={FADE},format=yuv420p"
+            run(["ffmpeg", "-y", "-v", "error", "-i", str(f), "-an", "-vf", vf, "-r", str(FPS), "-c:v", "libx264",
+                 "-preset", "veryfast" if DRAFT else "medium", "-crf", "23" if DRAFT else "19", "-pix_fmt", "yuv420p", str(out)])
+            clips.append(out); print(f"shot {im['id']:>5} {a/60:5.1f}m {dur:6.1f}s {f.name}（動く画像 {src:.1f}秒→{slow:.2f}倍）"); continue
         if DRAFT:
             vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
         else:

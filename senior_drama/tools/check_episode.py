@@ -145,7 +145,7 @@ def check_images():
     nocue = [c["text"][:20] for c in cues if not any(u and c["text"].startswith(u) for u in used)]
     if nocue:
         chk(f"画像の切り替えがない（映像：）指定 {len(nocue)}件（前の画像が続く。意図どおりか）：{nocue[:5]}")
-    have = [p.stem for p in (EP / "images").glob("*") if p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp")] if (EP / "images").exists() else []
+    have = [p.stem for p in (EP / "images").glob("*") if p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".mp4")] if (EP / "images").exists() else []
     need = [im["id"] for im in spec["images"] if not im.get("use") and im["id"] != "title"]
     left = [i for i in need if i not in have]
     (chk if left else ok)(f"画像ファイル {len(need)-len(left)}/{len(need)}枚" + (f"（未着：{','.join(left[:12])}{'…' if len(left) > 12 else ''}は仮画像になる）" if left else ""))
