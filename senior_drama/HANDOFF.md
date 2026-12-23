@@ -38,7 +38,8 @@
   2c. 和子の声は完了（2026-12-19 ユーザーOK）。VOICEVOXで直した14文を差し替え済み（話速0.98）。残りは脇役（修二・真由美・美穂・典子・職員・三浦・ハツ）の確認（listen/脇役まとめ.mp3）
   2e. 脇役全員の声も完了（2026-12-21 ユーザーOK）。差し替え：真由美2・美穂2・職員1・典子1・三浦弁護士2。**これで全員の音声が完了**。耳確認もすべて済み（2026-12-21）。次は画像
   2d. 読みの直し（共通）：ははは→ハハハ、一行→イチギョウ、怒り→イカリ、封筒→フウトウ、〇〇の行→ギョウ、以上の方→カタ。指摘された読みは readings_common.json の _must に入れ、check_episode.py が毎回全文で確かめる。聞き直しは listen_sheet.py（listen/聞き直しシート.txt）、届いたWAVは import_fix.py
-  3. 画像：`画像プロンプト_ep01.txt` で作り、`images/01.png` などとして受け取る（優先Aから）
+  3. 画像：`画像プロンプト_ep01.txt` で作り、`images/01.png` などとして受け取る（優先Aから）。画像は Gemini で作る（人物見本 `images/characters/` を添付し、先頭に `Create a 16:9 landscape image.`）。Firefly は無料3枚で尽きるので使わない
+  3b. 冒頭00だけ Google Flow（Veo 3.1 Lite、8秒）でアニメーションにする案。規約とクレジットは `ep01_video/動画生成_GoogleFlow調査.md`。mp4 を受け取ったら build_video.py を動画も差し込めるように直す（まだ未対応）
 - そろったら：build_audio → sync_description → check_episode audio →（「出力して」のあと）build_video → make_thumbnail → check_episode video。サムネの名前札の位置は実際の画像を見て直す
 
 ## 次にやること（候補）
